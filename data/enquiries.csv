@@ -1,0 +1,2001 @@
+enquiry_id,course,source,response_time_minutes,num_follow_ups,location,outcome
+ENQ-00001,MHT-CET,Google Ads,15,2,Kalyan,Joined
+ENQ-00002,NEET,Referral,64,1,Mumbai,Not joined
+ENQ-00003,MHT-CET,Education Fair,23,3,Dombivli,Joined
+ENQ-00004,MHT-CET,Website,8,4,Thane,Joined
+ENQ-00005,JEE,Instagram,31,3,Navi Mumbai,Joined
+ENQ-00006,CUET,Google Ads,142,1,Thane,Not joined
+ENQ-00007,MHT-CET,Referral,63,2,Mumbai,Joined
+ENQ-00008,MHT-CET,Instagram,275,3,Thane,Not joined
+ENQ-00009,JEE,Instagram,48,5,Thane,Not joined
+ENQ-00010,NEET,Website,414,1,Navi Mumbai,Not joined
+ENQ-00011,NEET,Instagram,48,1,Thane,Joined
+ENQ-00012,CUET,Walk-in,41,2,Thane,Joined
+ENQ-00013,Foundation,Instagram,12,1,Other,Not joined
+ENQ-00014,MHT-CET,Referral,116,6,Thane,Joined
+ENQ-00015,NEET,Referral,25,2,Navi Mumbai,Joined
+ENQ-00016,JEE,Referral,22,2,Navi Mumbai,Joined
+ENQ-00017,Foundation,Walk-in,137,1,Thane,Joined
+ENQ-00018,JEE,Instagram,122,2,Mumbai,Joined
+ENQ-00019,MHT-CET,Website,119,6,Thane,Not joined
+ENQ-00020,Foundation,Walk-in,29,2,Kalyan,Joined
+ENQ-00021,MHT-CET,Website,39,0,Thane,Not joined
+ENQ-00022,NEET,Instagram,38,1,Thane,Joined
+ENQ-00023,CUET,Instagram,85,6,Mumbai,Not joined
+ENQ-00024,MHT-CET,Instagram,177,6,Dombivli,Joined
+ENQ-00025,MHT-CET,Referral,57,1,Dombivli,Joined
+ENQ-00026,JEE,Walk-in,264,3,Other,Joined
+ENQ-00027,NEET,Google Ads,95,0,Navi Mumbai,Not joined
+ENQ-00028,JEE,Walk-in,32,2,Kalyan,Joined
+ENQ-00029,JEE,Referral,89,1,Mumbai,Joined
+ENQ-00030,MHT-CET,Referral,205,4,Dombivli,Joined
+ENQ-00031,MHT-CET,Instagram,270,5,Mumbai,Joined
+ENQ-00032,CUET,Referral,125,1,Mumbai,Joined
+ENQ-00033,NEET,Walk-in,41,2,Navi Mumbai,Joined
+ENQ-00034,NEET,Referral,33,0,Navi Mumbai,Joined
+ENQ-00035,NEET,Instagram,70,1,Thane,Joined
+ENQ-00036,JEE,Google Ads,198,0,Mumbai,Not joined
+ENQ-00037,JEE,Google Ads,61,1,Mumbai,Not joined
+ENQ-00038,NEET,Instagram,62,6,Dombivli,Not joined
+ENQ-00039,JEE,Website,42,0,Mumbai,Joined
+ENQ-00040,MHT-CET,Website,30,4,Dombivli,Joined
+ENQ-00041,NEET,Walk-in,35,0,Mumbai,Joined
+ENQ-00042,MHT-CET,Google Ads,46,2,Kalyan,Joined
+ENQ-00043,MHT-CET,Website,207,2,Thane,Not joined
+ENQ-00044,NEET,Google Ads,32,5,Other,Not joined
+ENQ-00045,MHT-CET,Education Fair,43,1,Mumbai,Joined
+ENQ-00046,MHT-CET,Instagram,18,1,Thane,Joined
+ENQ-00047,NEET,Referral,80,3,Thane,Joined
+ENQ-00048,NEET,Referral,148,3,Thane,Not joined
+ENQ-00049,MHT-CET,Instagram,189,3,Mumbai,Joined
+ENQ-00050,JEE,Walk-in,49,0,Kalyan,Joined
+ENQ-00051,JEE,Education Fair,70,1,Other,Not joined
+ENQ-00052,JEE,Instagram,35,4,Kalyan,Joined
+ENQ-00053,MHT-CET,Referral,67,3,Navi Mumbai,Not joined
+ENQ-00054,MHT-CET,Google Ads,55,3,Mumbai,Joined
+ENQ-00055,MHT-CET,Walk-in,43,1,Dombivli,Not joined
+ENQ-00056,MHT-CET,Referral,46,1,Dombivli,Not joined
+ENQ-00057,NEET,Education Fair,62,5,Thane,Joined
+ENQ-00058,Foundation,Referral,31,3,Other,Joined
+ENQ-00059,JEE,Instagram,32,1,Mumbai,Not joined
+ENQ-00060,JEE,Instagram,205,5,Dombivli,Not joined
+ENQ-00061,MHT-CET,Google Ads,531,2,Other,Not joined
+ENQ-00062,NEET,Walk-in,13,1,Kalyan,Joined
+ENQ-00063,Foundation,Referral,12,2,Thane,Joined
+ENQ-00064,MHT-CET,Instagram,16,3,Navi Mumbai,Not joined
+ENQ-00065,Foundation,Referral,37,2,Thane,Joined
+ENQ-00066,Foundation,Google Ads,95,2,Kalyan,Not joined
+ENQ-00067,Foundation,Referral,71,3,Thane,Joined
+ENQ-00068,NEET,Education Fair,48,1,Kalyan,Joined
+ENQ-00069,JEE,Walk-in,67,5,Dombivli,Joined
+ENQ-00070,NEET,Referral,21,2,Thane,Joined
+ENQ-00071,JEE,Google Ads,32,2,Mumbai,Not joined
+ENQ-00072,NEET,Referral,40,3,Navi Mumbai,Joined
+ENQ-00073,MHT-CET,Walk-in,9,3,Mumbai,Joined
+ENQ-00074,JEE,Google Ads,13,2,Thane,Not joined
+ENQ-00075,JEE,Walk-in,14,3,Thane,Joined
+ENQ-00076,NEET,Referral,84,4,Mumbai,Joined
+ENQ-00077,NEET,Education Fair,51,4,Navi Mumbai,Joined
+ENQ-00078,MHT-CET,Instagram,72,4,Navi Mumbai,Joined
+ENQ-00079,Foundation,Walk-in,7,1,Thane,Not joined
+ENQ-00080,MHT-CET,Instagram,10,2,Mumbai,Joined
+ENQ-00081,MHT-CET,Walk-in,76,2,Mumbai,Joined
+ENQ-00082,NEET,Instagram,3,0,Thane,Joined
+ENQ-00083,MHT-CET,Website,129,3,Kalyan,Not joined
+ENQ-00084,JEE,Instagram,7,1,Mumbai,Joined
+ENQ-00085,JEE,Website,90,1,Navi Mumbai,Joined
+ENQ-00086,JEE,Walk-in,17,1,Other,Not joined
+ENQ-00087,MHT-CET,Walk-in,110,1,Navi Mumbai,Joined
+ENQ-00088,NEET,Walk-in,852,1,Navi Mumbai,Not joined
+ENQ-00089,JEE,Website,5,3,Thane,Joined
+ENQ-00090,Foundation,Referral,78,2,Thane,Joined
+ENQ-00091,JEE,Walk-in,7,1,Thane,Joined
+ENQ-00092,MHT-CET,Google Ads,61,1,Kalyan,Not joined
+ENQ-00093,NEET,Referral,33,4,Dombivli,Joined
+ENQ-00094,NEET,Instagram,46,0,Thane,Not joined
+ENQ-00095,NEET,Google Ads,17,2,Thane,Joined
+ENQ-00096,Foundation,Walk-in,85,2,Mumbai,Joined
+ENQ-00097,NEET,Instagram,10,2,Navi Mumbai,Joined
+ENQ-00098,JEE,Referral,132,4,Navi Mumbai,Joined
+ENQ-00099,JEE,Instagram,27,3,Kalyan,Joined
+ENQ-00100,CUET,Instagram,11,6,Dombivli,Joined
+ENQ-00101,CUET,Website,184,4,Thane,Joined
+ENQ-00102,MHT-CET,Instagram,38,1,Navi Mumbai,Not joined
+ENQ-00103,NEET,Google Ads,248,1,Navi Mumbai,Not joined
+ENQ-00104,CUET,Google Ads,129,2,Mumbai,Not joined
+ENQ-00105,MHT-CET,Website,19,2,Dombivli,Joined
+ENQ-00106,MHT-CET,Website,37,2,Thane,Joined
+ENQ-00107,NEET,Website,45,1,Kalyan,Joined
+ENQ-00108,NEET,Education Fair,172,1,Kalyan,Not joined
+ENQ-00109,JEE,Walk-in,61,2,Dombivli,Joined
+ENQ-00110,CUET,Instagram,48,3,Mumbai,Joined
+ENQ-00111,NEET,Referral,33,3,Mumbai,Joined
+ENQ-00112,JEE,Referral,39,6,Dombivli,Joined
+ENQ-00113,NEET,Instagram,140,1,Kalyan,Not joined
+ENQ-00114,Foundation,Website,41,2,Mumbai,Not joined
+ENQ-00115,JEE,Instagram,28,5,Kalyan,Not joined
+ENQ-00116,MHT-CET,Google Ads,24,3,Thane,Joined
+ENQ-00117,MHT-CET,Walk-in,24,3,Navi Mumbai,Not joined
+ENQ-00118,MHT-CET,Instagram,11,2,Dombivli,Joined
+ENQ-00119,NEET,Instagram,20,0,Mumbai,Not joined
+ENQ-00120,Foundation,Instagram,168,4,Mumbai,Not joined
+ENQ-00121,Foundation,Walk-in,33,3,Other,Joined
+ENQ-00122,Foundation,Instagram,79,2,Dombivli,Not joined
+ENQ-00123,JEE,Walk-in,4,2,Dombivli,Joined
+ENQ-00124,NEET,Instagram,69,2,Mumbai,Not joined
+ENQ-00125,JEE,Walk-in,35,1,Other,Joined
+ENQ-00126,NEET,Walk-in,26,3,Thane,Joined
+ENQ-00127,NEET,Walk-in,48,2,Mumbai,Joined
+ENQ-00128,JEE,Walk-in,25,0,Mumbai,Not joined
+ENQ-00129,JEE,Instagram,5,2,Dombivli,Joined
+ENQ-00130,Foundation,Instagram,97,5,Dombivli,Not joined
+ENQ-00131,JEE,Instagram,51,2,Kalyan,Not joined
+ENQ-00132,CUET,Website,30,2,Navi Mumbai,Joined
+ENQ-00133,Foundation,Education Fair,16,3,Mumbai,Joined
+ENQ-00134,NEET,Google Ads,10,4,Mumbai,Joined
+ENQ-00135,Foundation,Referral,50,3,Mumbai,Not joined
+ENQ-00136,JEE,Referral,187,4,Thane,Not joined
+ENQ-00137,CUET,Walk-in,49,0,Mumbai,Not joined
+ENQ-00138,NEET,Website,11,5,Dombivli,Joined
+ENQ-00139,MHT-CET,Website,50,4,Kalyan,Joined
+ENQ-00140,JEE,Google Ads,38,2,Dombivli,Not joined
+ENQ-00141,NEET,Google Ads,92,3,Mumbai,Not joined
+ENQ-00142,NEET,Referral,72,1,Navi Mumbai,Joined
+ENQ-00143,CUET,Website,2,2,Thane,Joined
+ENQ-00144,Foundation,Google Ads,68,1,Mumbai,Joined
+ENQ-00145,NEET,Walk-in,16,0,Mumbai,Joined
+ENQ-00146,NEET,Google Ads,10,6,Thane,Joined
+ENQ-00147,NEET,Instagram,34,1,Thane,Joined
+ENQ-00148,Foundation,Education Fair,60,3,Kalyan,Joined
+ENQ-00149,NEET,Website,9,1,Mumbai,Joined
+ENQ-00150,JEE,Instagram,79,2,Mumbai,Not joined
+ENQ-00151,MHT-CET,Website,84,2,Thane,Not joined
+ENQ-00152,MHT-CET,Instagram,42,1,Navi Mumbai,Joined
+ENQ-00153,JEE,Website,18,3,Mumbai,Not joined
+ENQ-00154,Foundation,Google Ads,16,5,Mumbai,Not joined
+ENQ-00155,JEE,Website,107,2,Navi Mumbai,Not joined
+ENQ-00156,MHT-CET,Google Ads,10,6,Thane,Not joined
+ENQ-00157,NEET,Instagram,111,3,Dombivli,Not joined
+ENQ-00158,MHT-CET,Walk-in,35,3,Thane,Joined
+ENQ-00159,MHT-CET,Referral,37,1,Mumbai,Joined
+ENQ-00160,MHT-CET,Instagram,8,0,Thane,Not joined
+ENQ-00161,JEE,Referral,35,4,Navi Mumbai,Joined
+ENQ-00162,CUET,Walk-in,72,2,Thane,Joined
+ENQ-00163,JEE,Walk-in,11,2,Dombivli,Joined
+ENQ-00164,JEE,Referral,65,4,Mumbai,Joined
+ENQ-00165,Foundation,Google Ads,44,1,Navi Mumbai,Not joined
+ENQ-00166,NEET,Walk-in,22,3,Thane,Joined
+ENQ-00167,MHT-CET,Google Ads,91,1,Thane,Not joined
+ENQ-00168,MHT-CET,Referral,5,5,Mumbai,Joined
+ENQ-00169,NEET,Walk-in,56,1,Navi Mumbai,Not joined
+ENQ-00170,CUET,Referral,188,1,Mumbai,Not joined
+ENQ-00171,NEET,Referral,159,3,Other,Not joined
+ENQ-00172,Foundation,Walk-in,59,1,Kalyan,Not joined
+ENQ-00173,NEET,Referral,30,5,Other,Not joined
+ENQ-00174,CUET,Instagram,22,3,Thane,Not joined
+ENQ-00175,JEE,Walk-in,30,1,Kalyan,Joined
+ENQ-00176,JEE,Referral,68,1,Navi Mumbai,Joined
+ENQ-00177,NEET,Referral,19,5,Navi Mumbai,Joined
+ENQ-00178,CUET,Google Ads,83,3,Other,Joined
+ENQ-00179,MHT-CET,Walk-in,307,4,Navi Mumbai,Not joined
+ENQ-00180,MHT-CET,Education Fair,38,0,Dombivli,Not joined
+ENQ-00181,MHT-CET,Google Ads,11,5,Kalyan,Not joined
+ENQ-00182,MHT-CET,Education Fair,11,2,Thane,Joined
+ENQ-00183,Foundation,Google Ads,85,3,Kalyan,Not joined
+ENQ-00184,NEET,Instagram,38,2,Mumbai,Not joined
+ENQ-00185,MHT-CET,Referral,93,0,Dombivli,Joined
+ENQ-00186,MHT-CET,Instagram,24,5,Dombivli,Not joined
+ENQ-00187,NEET,Google Ads,89,6,Thane,Joined
+ENQ-00188,JEE,Referral,35,2,Thane,Joined
+ENQ-00189,MHT-CET,Walk-in,20,5,Thane,Joined
+ENQ-00190,NEET,Google Ads,28,1,Mumbai,Not joined
+ENQ-00191,CUET,Instagram,13,1,Thane,Not joined
+ENQ-00192,JEE,Referral,268,0,Kalyan,Not joined
+ENQ-00193,JEE,Website,37,2,Navi Mumbai,Joined
+ENQ-00194,MHT-CET,Instagram,75,0,Dombivli,Not joined
+ENQ-00195,JEE,Referral,24,2,Thane,Joined
+ENQ-00196,JEE,Google Ads,15,1,Mumbai,Not joined
+ENQ-00197,Foundation,Instagram,32,3,Thane,Joined
+ENQ-00198,MHT-CET,Referral,115,4,Dombivli,Joined
+ENQ-00199,JEE,Walk-in,25,3,Thane,Joined
+ENQ-00200,NEET,Website,18,1,Thane,Joined
+ENQ-00201,MHT-CET,Instagram,47,3,Thane,Not joined
+ENQ-00202,CUET,Google Ads,65,1,Dombivli,Not joined
+ENQ-00203,Foundation,Google Ads,193,3,Thane,Not joined
+ENQ-00204,JEE,Instagram,57,2,Navi Mumbai,Joined
+ENQ-00205,JEE,Walk-in,75,2,Kalyan,Joined
+ENQ-00206,JEE,Referral,80,0,Kalyan,Not joined
+ENQ-00207,JEE,Website,14,4,Thane,Not joined
+ENQ-00208,MHT-CET,Referral,16,5,Thane,Joined
+ENQ-00209,JEE,Instagram,14,3,Mumbai,Joined
+ENQ-00210,Foundation,Instagram,11,5,Thane,Joined
+ENQ-00211,MHT-CET,Education Fair,86,5,Kalyan,Joined
+ENQ-00212,Foundation,Referral,53,1,Mumbai,Not joined
+ENQ-00213,JEE,Google Ads,44,3,Mumbai,Joined
+ENQ-00214,MHT-CET,Referral,3,2,Thane,Joined
+ENQ-00215,MHT-CET,Google Ads,285,2,Navi Mumbai,Not joined
+ENQ-00216,MHT-CET,Instagram,17,1,Thane,Joined
+ENQ-00217,JEE,Instagram,284,6,Kalyan,Not joined
+ENQ-00218,JEE,Google Ads,10,3,Thane,Joined
+ENQ-00219,CUET,Google Ads,19,1,Other,Joined
+ENQ-00220,NEET,Walk-in,5,2,Kalyan,Joined
+ENQ-00221,NEET,Walk-in,57,2,Thane,Joined
+ENQ-00222,NEET,Referral,14,3,Thane,Joined
+ENQ-00223,MHT-CET,Referral,15,5,Mumbai,Joined
+ENQ-00224,CUET,Instagram,11,1,Thane,Joined
+ENQ-00225,NEET,Google Ads,85,2,Thane,Not joined
+ENQ-00226,CUET,Walk-in,80,3,Dombivli,Not joined
+ENQ-00227,JEE,Website,226,2,Navi Mumbai,Not joined
+ENQ-00228,Foundation,Instagram,21,2,Thane,Not joined
+ENQ-00229,Foundation,Instagram,50,0,Navi Mumbai,Not joined
+ENQ-00230,JEE,Website,12,1,Thane,Joined
+ENQ-00231,JEE,Walk-in,29,2,Other,Joined
+ENQ-00232,NEET,Website,25,5,Thane,Joined
+ENQ-00233,CUET,Instagram,63,2,Kalyan,Not joined
+ENQ-00234,Foundation,Google Ads,106,1,Kalyan,Not joined
+ENQ-00235,CUET,Website,104,3,Thane,Joined
+ENQ-00236,MHT-CET,Google Ads,18,5,Thane,Not joined
+ENQ-00237,NEET,Instagram,104,2,Mumbai,Not joined
+ENQ-00238,MHT-CET,Walk-in,39,0,Dombivli,Not joined
+ENQ-00239,JEE,Walk-in,30,3,Navi Mumbai,Joined
+ENQ-00240,JEE,Referral,21,2,Navi Mumbai,Not joined
+ENQ-00241,MHT-CET,Walk-in,24,3,Kalyan,Joined
+ENQ-00242,MHT-CET,Instagram,212,1,Dombivli,Not joined
+ENQ-00243,JEE,Walk-in,54,0,Mumbai,Joined
+ENQ-00244,Foundation,Walk-in,48,2,Mumbai,Not joined
+ENQ-00245,Foundation,Walk-in,32,3,Kalyan,Not joined
+ENQ-00246,MHT-CET,Instagram,413,2,Thane,Not joined
+ENQ-00247,Foundation,Walk-in,140,1,Dombivli,Not joined
+ENQ-00248,NEET,Website,20,2,Thane,Joined
+ENQ-00249,NEET,Walk-in,31,3,Thane,Joined
+ENQ-00250,NEET,Walk-in,33,0,Dombivli,Not joined
+ENQ-00251,MHT-CET,Referral,46,3,Mumbai,Joined
+ENQ-00252,MHT-CET,Website,21,3,Thane,Joined
+ENQ-00253,NEET,Walk-in,61,2,Thane,Joined
+ENQ-00254,JEE,Referral,161,6,Navi Mumbai,Joined
+ENQ-00255,JEE,Education Fair,12,4,Dombivli,Not joined
+ENQ-00256,MHT-CET,Referral,14,1,Thane,Not joined
+ENQ-00257,MHT-CET,Google Ads,26,0,Thane,Not joined
+ENQ-00258,JEE,Google Ads,27,1,Mumbai,Not joined
+ENQ-00259,JEE,Instagram,270,1,Other,Not joined
+ENQ-00260,Foundation,Referral,105,2,Thane,Joined
+ENQ-00261,JEE,Website,99,5,Other,Joined
+ENQ-00262,MHT-CET,Education Fair,31,4,Dombivli,Not joined
+ENQ-00263,NEET,Referral,31,1,Thane,Not joined
+ENQ-00264,JEE,Instagram,10,2,Dombivli,Joined
+ENQ-00265,CUET,Referral,85,0,Kalyan,Not joined
+ENQ-00266,JEE,Instagram,64,2,Mumbai,Not joined
+ENQ-00267,NEET,Website,137,0,Mumbai,Joined
+ENQ-00268,JEE,Referral,33,5,Dombivli,Joined
+ENQ-00269,JEE,Website,35,4,Dombivli,Joined
+ENQ-00270,JEE,Google Ads,48,1,Kalyan,Not joined
+ENQ-00271,JEE,Website,94,3,Other,Not joined
+ENQ-00272,JEE,Website,10,2,Mumbai,Joined
+ENQ-00273,JEE,Website,81,4,Dombivli,Joined
+ENQ-00274,Foundation,Google Ads,40,2,Dombivli,Not joined
+ENQ-00275,MHT-CET,Google Ads,15,1,Thane,Not joined
+ENQ-00276,NEET,Instagram,6,3,Thane,Joined
+ENQ-00277,NEET,Referral,36,0,Mumbai,Not joined
+ENQ-00278,Foundation,Instagram,160,2,Dombivli,Not joined
+ENQ-00279,MHT-CET,Google Ads,199,1,Thane,Not joined
+ENQ-00280,MHT-CET,Website,57,3,Kalyan,Joined
+ENQ-00281,JEE,Referral,261,4,Thane,Not joined
+ENQ-00282,JEE,Instagram,39,0,Mumbai,Not joined
+ENQ-00283,JEE,Walk-in,100,2,Navi Mumbai,Not joined
+ENQ-00284,JEE,Website,26,3,Thane,Joined
+ENQ-00285,Foundation,Instagram,25,1,Dombivli,Not joined
+ENQ-00286,NEET,Instagram,21,2,Thane,Not joined
+ENQ-00287,JEE,Google Ads,6,3,Dombivli,Joined
+ENQ-00288,NEET,Website,137,2,Thane,Joined
+ENQ-00289,Foundation,Instagram,22,4,Other,Joined
+ENQ-00290,JEE,Walk-in,19,2,Navi Mumbai,Joined
+ENQ-00291,MHT-CET,Education Fair,13,3,Thane,Joined
+ENQ-00292,JEE,Website,33,1,Thane,Not joined
+ENQ-00293,CUET,Website,216,0,Thane,Not joined
+ENQ-00294,JEE,Walk-in,296,0,Navi Mumbai,Not joined
+ENQ-00295,MHT-CET,Walk-in,8,4,Dombivli,Joined
+ENQ-00296,CUET,Instagram,29,4,Mumbai,Joined
+ENQ-00297,CUET,Website,15,4,Mumbai,Joined
+ENQ-00298,MHT-CET,Instagram,103,1,Navi Mumbai,Not joined
+ENQ-00299,MHT-CET,Instagram,53,2,Navi Mumbai,Joined
+ENQ-00300,Foundation,Website,22,4,Kalyan,Not joined
+ENQ-00301,MHT-CET,Google Ads,43,3,Mumbai,Not joined
+ENQ-00302,JEE,Website,26,0,Kalyan,Not joined
+ENQ-00303,Foundation,Referral,187,4,Other,Not joined
+ENQ-00304,Foundation,Referral,68,1,Mumbai,Not joined
+ENQ-00305,MHT-CET,Referral,76,1,Thane,Joined
+ENQ-00306,NEET,Walk-in,3,4,Thane,Joined
+ENQ-00307,NEET,Referral,38,2,Navi Mumbai,Joined
+ENQ-00308,Foundation,Referral,293,2,Mumbai,Not joined
+ENQ-00309,NEET,Referral,143,2,Other,Not joined
+ENQ-00310,JEE,Google Ads,7,6,Navi Mumbai,Not joined
+ENQ-00311,NEET,Education Fair,30,0,Navi Mumbai,Not joined
+ENQ-00312,NEET,Instagram,13,3,Dombivli,Joined
+ENQ-00313,JEE,Walk-in,206,1,Thane,Not joined
+ENQ-00314,NEET,Instagram,51,0,Dombivli,Not joined
+ENQ-00315,NEET,Walk-in,20,2,Thane,Joined
+ENQ-00316,NEET,Walk-in,42,2,Navi Mumbai,Joined
+ENQ-00317,NEET,Instagram,3,1,Other,Joined
+ENQ-00318,MHT-CET,Website,14,2,Kalyan,Joined
+ENQ-00319,NEET,Referral,42,3,Dombivli,Joined
+ENQ-00320,CUET,Google Ads,90,2,Mumbai,Not joined
+ENQ-00321,CUET,Instagram,6,3,Dombivli,Joined
+ENQ-00322,NEET,Instagram,28,4,Navi Mumbai,Joined
+ENQ-00323,NEET,Referral,106,2,Navi Mumbai,Not joined
+ENQ-00324,Foundation,Instagram,10,2,Thane,Not joined
+ENQ-00325,MHT-CET,Walk-in,50,2,Thane,Not joined
+ENQ-00326,MHT-CET,Education Fair,43,2,Navi Mumbai,Joined
+ENQ-00327,MHT-CET,Instagram,206,0,Thane,Not joined
+ENQ-00328,Foundation,Instagram,33,1,Kalyan,Joined
+ENQ-00329,Foundation,Referral,34,1,Dombivli,Joined
+ENQ-00330,NEET,Referral,91,2,Other,Not joined
+ENQ-00331,MHT-CET,Referral,11,6,Thane,Joined
+ENQ-00332,JEE,Walk-in,33,2,Other,Joined
+ENQ-00333,MHT-CET,Google Ads,26,2,Thane,Joined
+ENQ-00334,MHT-CET,Instagram,35,2,Mumbai,Joined
+ENQ-00335,JEE,Referral,91,3,Dombivli,Joined
+ENQ-00336,Foundation,Website,68,2,Thane,Not joined
+ENQ-00337,JEE,Google Ads,20,2,Thane,Not joined
+ENQ-00338,MHT-CET,Walk-in,46,3,Thane,Joined
+ENQ-00339,JEE,Referral,167,0,Mumbai,Not joined
+ENQ-00340,CUET,Instagram,18,2,Dombivli,Not joined
+ENQ-00341,JEE,Instagram,46,2,Thane,Not joined
+ENQ-00342,CUET,Instagram,34,3,Thane,Joined
+ENQ-00343,MHT-CET,Website,38,6,Navi Mumbai,Not joined
+ENQ-00344,Foundation,Walk-in,9,4,Thane,Joined
+ENQ-00345,MHT-CET,Website,155,2,Kalyan,Joined
+ENQ-00346,MHT-CET,Instagram,19,1,Other,Not joined
+ENQ-00347,CUET,Google Ads,107,2,Kalyan,Not joined
+ENQ-00348,NEET,Google Ads,22,4,Dombivli,Not joined
+ENQ-00349,Foundation,Instagram,22,5,Mumbai,Joined
+ENQ-00350,JEE,Instagram,128,4,Dombivli,Not joined
+ENQ-00351,Foundation,Instagram,104,1,Thane,Not joined
+ENQ-00352,JEE,Google Ads,49,3,Thane,Not joined
+ENQ-00353,Foundation,Instagram,83,4,Navi Mumbai,Not joined
+ENQ-00354,Foundation,Referral,31,3,Thane,Joined
+ENQ-00355,NEET,Referral,40,3,Dombivli,Not joined
+ENQ-00356,Foundation,Google Ads,22,2,Kalyan,Joined
+ENQ-00357,MHT-CET,Referral,95,3,Other,Joined
+ENQ-00358,MHT-CET,Referral,21,1,Mumbai,Joined
+ENQ-00359,NEET,Education Fair,166,0,Mumbai,Not joined
+ENQ-00360,Foundation,Instagram,30,4,Kalyan,Joined
+ENQ-00361,CUET,Google Ads,41,5,Thane,Not joined
+ENQ-00362,JEE,Instagram,83,4,Navi Mumbai,Joined
+ENQ-00363,JEE,Referral,41,1,Navi Mumbai,Joined
+ENQ-00364,JEE,Google Ads,30,0,Other,Not joined
+ENQ-00365,MHT-CET,Website,39,1,Kalyan,Not joined
+ENQ-00366,NEET,Website,95,4,Thane,Joined
+ENQ-00367,MHT-CET,Walk-in,22,3,Mumbai,Joined
+ENQ-00368,MHT-CET,Referral,36,5,Navi Mumbai,Joined
+ENQ-00369,NEET,Walk-in,41,2,Thane,Joined
+ENQ-00370,MHT-CET,Referral,92,2,Mumbai,Joined
+ENQ-00371,MHT-CET,Referral,37,4,Thane,Joined
+ENQ-00372,NEET,Walk-in,225,1,Thane,Joined
+ENQ-00373,NEET,Walk-in,35,5,Mumbai,Joined
+ENQ-00374,NEET,Walk-in,32,3,Thane,Joined
+ENQ-00375,JEE,Walk-in,34,0,Navi Mumbai,Joined
+ENQ-00376,JEE,Instagram,12,0,Thane,Not joined
+ENQ-00377,CUET,Google Ads,15,4,Kalyan,Joined
+ENQ-00378,NEET,Website,24,3,Thane,Joined
+ENQ-00379,NEET,Instagram,119,3,Dombivli,Joined
+ENQ-00380,MHT-CET,Website,39,3,Thane,Not joined
+ENQ-00381,Foundation,Google Ads,26,2,Navi Mumbai,Not joined
+ENQ-00382,CUET,Instagram,130,4,Mumbai,Not joined
+ENQ-00383,MHT-CET,Instagram,177,5,Thane,Not joined
+ENQ-00384,NEET,Instagram,133,1,Mumbai,Not joined
+ENQ-00385,NEET,Instagram,18,3,Dombivli,Not joined
+ENQ-00386,CUET,Website,25,1,Dombivli,Not joined
+ENQ-00387,MHT-CET,Education Fair,227,1,Mumbai,Not joined
+ENQ-00388,CUET,Instagram,51,2,Thane,Not joined
+ENQ-00389,JEE,Website,31,4,Kalyan,Not joined
+ENQ-00390,MHT-CET,Instagram,80,0,Navi Mumbai,Not joined
+ENQ-00391,Foundation,Referral,105,2,Thane,Joined
+ENQ-00392,JEE,Website,24,3,Kalyan,Not joined
+ENQ-00393,Foundation,Walk-in,50,0,Mumbai,Not joined
+ENQ-00394,MHT-CET,Instagram,98,4,Navi Mumbai,Not joined
+ENQ-00395,JEE,Referral,13,5,Mumbai,Joined
+ENQ-00396,NEET,Education Fair,41,0,Mumbai,Joined
+ENQ-00397,MHT-CET,Walk-in,14,1,Thane,Joined
+ENQ-00398,NEET,Instagram,16,6,Kalyan,Joined
+ENQ-00399,NEET,Instagram,24,1,Thane,Joined
+ENQ-00400,NEET,Referral,64,0,Kalyan,Joined
+ENQ-00401,NEET,Referral,30,5,Dombivli,Joined
+ENQ-00402,CUET,Google Ads,22,4,Kalyan,Not joined
+ENQ-00403,MHT-CET,Website,42,3,Thane,Joined
+ENQ-00404,JEE,Google Ads,14,2,Thane,Joined
+ENQ-00405,CUET,Google Ads,61,5,Mumbai,Joined
+ENQ-00406,MHT-CET,Instagram,118,3,Navi Mumbai,Not joined
+ENQ-00407,NEET,Referral,38,3,Dombivli,Joined
+ENQ-00408,MHT-CET,Walk-in,33,4,Mumbai,Joined
+ENQ-00409,JEE,Walk-in,58,3,Dombivli,Joined
+ENQ-00410,CUET,Google Ads,6,2,Thane,Joined
+ENQ-00411,MHT-CET,Website,67,2,Mumbai,Joined
+ENQ-00412,MHT-CET,Education Fair,770,2,Thane,Joined
+ENQ-00413,JEE,Referral,36,2,Kalyan,Joined
+ENQ-00414,MHT-CET,Referral,36,2,Thane,Joined
+ENQ-00415,JEE,Referral,82,2,Thane,Joined
+ENQ-00416,JEE,Instagram,193,4,Kalyan,Not joined
+ENQ-00417,JEE,Instagram,102,2,Navi Mumbai,Not joined
+ENQ-00418,MHT-CET,Referral,5,0,Thane,Joined
+ENQ-00419,JEE,Instagram,69,1,Thane,Joined
+ENQ-00420,CUET,Google Ads,466,1,Mumbai,Not joined
+ENQ-00421,MHT-CET,Instagram,73,4,Mumbai,Joined
+ENQ-00422,JEE,Instagram,14,2,Thane,Joined
+ENQ-00423,JEE,Website,53,1,Navi Mumbai,Not joined
+ENQ-00424,JEE,Instagram,12,4,Thane,Joined
+ENQ-00425,Foundation,Google Ads,130,0,Navi Mumbai,Not joined
+ENQ-00426,MHT-CET,Website,16,1,Mumbai,Not joined
+ENQ-00427,JEE,Instagram,43,4,Thane,Joined
+ENQ-00428,MHT-CET,Website,18,2,Thane,Joined
+ENQ-00429,JEE,Website,24,3,Thane,Joined
+ENQ-00430,MHT-CET,Website,166,4,Thane,Joined
+ENQ-00431,CUET,Google Ads,45,5,Mumbai,Joined
+ENQ-00432,MHT-CET,Website,24,0,Dombivli,Not joined
+ENQ-00433,MHT-CET,Referral,14,4,Dombivli,Joined
+ENQ-00434,MHT-CET,Walk-in,7,3,Mumbai,Joined
+ENQ-00435,JEE,Website,12,1,Navi Mumbai,Joined
+ENQ-00436,JEE,Education Fair,45,5,Navi Mumbai,Joined
+ENQ-00437,JEE,Referral,103,2,Dombivli,Joined
+ENQ-00438,Foundation,Website,24,4,Thane,Not joined
+ENQ-00439,MHT-CET,Referral,180,3,Thane,Joined
+ENQ-00440,Foundation,Website,20,2,Mumbai,Joined
+ENQ-00441,MHT-CET,Education Fair,32,1,Thane,Not joined
+ENQ-00442,JEE,Instagram,15,5,Mumbai,Not joined
+ENQ-00443,MHT-CET,Instagram,104,2,Dombivli,Joined
+ENQ-00444,JEE,Referral,297,0,Dombivli,Not joined
+ENQ-00445,NEET,Referral,8,0,Thane,Joined
+ENQ-00446,MHT-CET,Referral,29,3,Mumbai,Joined
+ENQ-00447,CUET,Instagram,134,1,Mumbai,Not joined
+ENQ-00448,Foundation,Referral,10,3,Mumbai,Joined
+ENQ-00449,JEE,Referral,69,3,Navi Mumbai,Joined
+ENQ-00450,Foundation,Referral,129,1,Thane,Not joined
+ENQ-00451,JEE,Website,44,2,Dombivli,Not joined
+ENQ-00452,MHT-CET,Website,68,1,Other,Not joined
+ENQ-00453,MHT-CET,Website,215,5,Navi Mumbai,Joined
+ENQ-00454,JEE,Google Ads,257,4,Kalyan,Joined
+ENQ-00455,JEE,Website,38,1,Navi Mumbai,Not joined
+ENQ-00456,JEE,Referral,24,2,Mumbai,Joined
+ENQ-00457,CUET,Website,17,2,Thane,Joined
+ENQ-00458,NEET,Instagram,102,5,Navi Mumbai,Not joined
+ENQ-00459,MHT-CET,Walk-in,11,2,Thane,Joined
+ENQ-00460,Foundation,Referral,32,2,Dombivli,Not joined
+ENQ-00461,Foundation,Google Ads,45,5,Mumbai,Not joined
+ENQ-00462,JEE,Website,25,1,Mumbai,Joined
+ENQ-00463,CUET,Instagram,53,2,Mumbai,Not joined
+ENQ-00464,NEET,Referral,462,0,Other,Not joined
+ENQ-00465,Foundation,Instagram,36,3,Thane,Not joined
+ENQ-00466,MHT-CET,Website,27,2,Thane,Joined
+ENQ-00467,Foundation,Google Ads,106,5,Thane,Not joined
+ENQ-00468,CUET,Referral,51,2,Navi Mumbai,Not joined
+ENQ-00469,JEE,Referral,159,1,Other,Not joined
+ENQ-00470,Foundation,Walk-in,47,4,Thane,Joined
+ENQ-00471,NEET,Referral,32,4,Dombivli,Joined
+ENQ-00472,NEET,Google Ads,7,3,Thane,Joined
+ENQ-00473,JEE,Website,9,3,Navi Mumbai,Joined
+ENQ-00474,JEE,Referral,7,1,Thane,Not joined
+ENQ-00475,NEET,Walk-in,58,3,Mumbai,Joined
+ENQ-00476,NEET,Instagram,11,0,Navi Mumbai,Not joined
+ENQ-00477,NEET,Instagram,133,1,Navi Mumbai,Not joined
+ENQ-00478,Foundation,Instagram,42,5,Thane,Joined
+ENQ-00479,Foundation,Walk-in,32,3,Dombivli,Joined
+ENQ-00480,NEET,Google Ads,18,1,Other,Joined
+ENQ-00481,NEET,Referral,73,0,Mumbai,Joined
+ENQ-00482,JEE,Instagram,19,5,Navi Mumbai,Not joined
+ENQ-00483,Foundation,Instagram,16,0,Dombivli,Not joined
+ENQ-00484,NEET,Walk-in,125,1,Thane,Not joined
+ENQ-00485,JEE,Google Ads,57,1,Dombivli,Not joined
+ENQ-00486,NEET,Walk-in,32,0,Thane,Joined
+ENQ-00487,NEET,Website,74,1,Kalyan,Joined
+ENQ-00488,JEE,Google Ads,41,6,Thane,Joined
+ENQ-00489,Foundation,Instagram,58,2,Thane,Joined
+ENQ-00490,Foundation,Website,19,2,Navi Mumbai,Joined
+ENQ-00491,MHT-CET,Education Fair,289,3,Navi Mumbai,Not joined
+ENQ-00492,Foundation,Referral,23,2,Dombivli,Not joined
+ENQ-00493,MHT-CET,Instagram,177,3,Other,Joined
+ENQ-00494,NEET,Google Ads,34,3,Thane,Joined
+ENQ-00495,MHT-CET,Google Ads,87,3,Thane,Not joined
+ENQ-00496,Foundation,Referral,81,3,Mumbai,Joined
+ENQ-00497,NEET,Referral,120,4,Mumbai,Joined
+ENQ-00498,Foundation,Instagram,18,3,Mumbai,Not joined
+ENQ-00499,NEET,Google Ads,112,4,Dombivli,Joined
+ENQ-00500,Foundation,Referral,234,1,Kalyan,Not joined
+ENQ-00501,MHT-CET,Instagram,32,3,Thane,Joined
+ENQ-00502,MHT-CET,Website,42,3,Mumbai,Joined
+ENQ-00503,CUET,Education Fair,25,1,Navi Mumbai,Not joined
+ENQ-00504,Foundation,Google Ads,29,4,Mumbai,Not joined
+ENQ-00505,Foundation,Walk-in,206,1,Thane,Not joined
+ENQ-00506,MHT-CET,Instagram,16,1,Mumbai,Joined
+ENQ-00507,NEET,Google Ads,17,4,Mumbai,Not joined
+ENQ-00508,MHT-CET,Google Ads,187,1,Thane,Not joined
+ENQ-00509,NEET,Referral,73,2,Kalyan,Joined
+ENQ-00510,JEE,Website,303,2,Mumbai,Joined
+ENQ-00511,JEE,Referral,26,4,Navi Mumbai,Joined
+ENQ-00512,MHT-CET,Referral,46,2,Mumbai,Not joined
+ENQ-00513,JEE,Instagram,22,3,Dombivli,Joined
+ENQ-00514,NEET,Instagram,46,4,Thane,Not joined
+ENQ-00515,NEET,Instagram,7,3,Thane,Joined
+ENQ-00516,JEE,Google Ads,78,5,Mumbai,Joined
+ENQ-00517,NEET,Instagram,55,4,Mumbai,Joined
+ENQ-00518,MHT-CET,Instagram,38,2,Thane,Not joined
+ENQ-00519,JEE,Referral,28,5,Kalyan,Joined
+ENQ-00520,MHT-CET,Instagram,17,2,Thane,Joined
+ENQ-00521,MHT-CET,Instagram,81,0,Thane,Joined
+ENQ-00522,NEET,Referral,13,1,Mumbai,Joined
+ENQ-00523,JEE,Walk-in,66,3,Kalyan,Joined
+ENQ-00524,Foundation,Website,290,1,Dombivli,Not joined
+ENQ-00525,JEE,Google Ads,166,2,Kalyan,Not joined
+ENQ-00526,NEET,Instagram,10,2,Navi Mumbai,Joined
+ENQ-00527,CUET,Google Ads,24,2,Kalyan,Joined
+ENQ-00528,CUET,Google Ads,60,0,Kalyan,Not joined
+ENQ-00529,MHT-CET,Google Ads,38,4,Thane,Joined
+ENQ-00530,NEET,Website,11,2,Navi Mumbai,Not joined
+ENQ-00531,MHT-CET,Website,58,1,Kalyan,Not joined
+ENQ-00532,MHT-CET,Website,40,2,Mumbai,Joined
+ENQ-00533,NEET,Website,249,2,Navi Mumbai,Not joined
+ENQ-00534,Foundation,Instagram,32,3,Mumbai,Not joined
+ENQ-00535,JEE,Education Fair,123,2,Mumbai,Not joined
+ENQ-00536,JEE,Referral,12,0,Thane,Joined
+ENQ-00537,Foundation,Google Ads,15,4,Kalyan,Joined
+ENQ-00538,JEE,Walk-in,80,2,Dombivli,Not joined
+ENQ-00539,JEE,Instagram,113,0,Thane,Not joined
+ENQ-00540,MHT-CET,Referral,16,3,Mumbai,Joined
+ENQ-00541,CUET,Referral,41,3,Thane,Joined
+ENQ-00542,Foundation,Referral,11,3,Thane,Not joined
+ENQ-00543,MHT-CET,Walk-in,34,2,Other,Joined
+ENQ-00544,CUET,Instagram,90,2,Mumbai,Not joined
+ENQ-00545,JEE,Referral,27,2,Mumbai,Joined
+ENQ-00546,NEET,Walk-in,32,0,Thane,Joined
+ENQ-00547,NEET,Education Fair,14,1,Other,Joined
+ENQ-00548,JEE,Instagram,22,6,Thane,Not joined
+ENQ-00549,MHT-CET,Walk-in,215,3,Kalyan,Not joined
+ENQ-00550,NEET,Walk-in,43,2,Thane,Not joined
+ENQ-00551,NEET,Referral,16,1,Thane,Joined
+ENQ-00552,JEE,Referral,30,3,Kalyan,Joined
+ENQ-00553,JEE,Website,9,1,Thane,Joined
+ENQ-00554,CUET,Education Fair,15,1,Kalyan,Not joined
+ENQ-00555,JEE,Walk-in,147,1,Thane,Joined
+ENQ-00556,JEE,Website,35,3,Kalyan,Joined
+ENQ-00557,NEET,Instagram,244,3,Kalyan,Joined
+ENQ-00558,NEET,Walk-in,37,0,Kalyan,Not joined
+ENQ-00559,Foundation,Referral,39,0,Thane,Joined
+ENQ-00560,NEET,Instagram,74,3,Kalyan,Joined
+ENQ-00561,JEE,Website,3,2,Other,Joined
+ENQ-00562,JEE,Website,49,3,Thane,Joined
+ENQ-00563,MHT-CET,Website,39,1,Thane,Not joined
+ENQ-00564,Foundation,Referral,166,3,Dombivli,Joined
+ENQ-00565,Foundation,Website,101,5,Thane,Not joined
+ENQ-00566,MHT-CET,Walk-in,14,3,Kalyan,Not joined
+ENQ-00567,MHT-CET,Instagram,132,1,Kalyan,Not joined
+ENQ-00568,JEE,Instagram,32,3,Thane,Not joined
+ENQ-00569,NEET,Website,17,2,Navi Mumbai,Joined
+ENQ-00570,Foundation,Education Fair,49,0,Navi Mumbai,Not joined
+ENQ-00571,NEET,Instagram,33,1,Mumbai,Not joined
+ENQ-00572,MHT-CET,Referral,174,4,Dombivli,Joined
+ENQ-00573,NEET,Website,56,2,Thane,Joined
+ENQ-00574,MHT-CET,Google Ads,49,4,Mumbai,Not joined
+ENQ-00575,MHT-CET,Referral,95,2,Dombivli,Joined
+ENQ-00576,Foundation,Website,114,2,Thane,Joined
+ENQ-00577,CUET,Website,85,0,Dombivli,Joined
+ENQ-00578,Foundation,Google Ads,156,3,Thane,Not joined
+ENQ-00579,MHT-CET,Instagram,72,0,Mumbai,Not joined
+ENQ-00580,NEET,Google Ads,47,2,Thane,Joined
+ENQ-00581,NEET,Instagram,131,1,Kalyan,Not joined
+ENQ-00582,Foundation,Google Ads,37,2,Dombivli,Not joined
+ENQ-00583,JEE,Instagram,42,2,Dombivli,Joined
+ENQ-00584,NEET,Instagram,208,0,Other,Not joined
+ENQ-00585,CUET,Instagram,189,1,Kalyan,Not joined
+ENQ-00586,Foundation,Referral,40,6,Kalyan,Joined
+ENQ-00587,JEE,Walk-in,26,0,Mumbai,Joined
+ENQ-00588,NEET,Instagram,162,1,Dombivli,Not joined
+ENQ-00589,JEE,Referral,87,1,Navi Mumbai,Not joined
+ENQ-00590,JEE,Referral,55,2,Dombivli,Joined
+ENQ-00591,CUET,Website,30,3,Thane,Joined
+ENQ-00592,NEET,Google Ads,55,1,Mumbai,Joined
+ENQ-00593,NEET,Website,40,2,Kalyan,Joined
+ENQ-00594,Foundation,Instagram,22,3,Thane,Joined
+ENQ-00595,JEE,Walk-in,46,1,Thane,Not joined
+ENQ-00596,NEET,Google Ads,52,5,Other,Not joined
+ENQ-00597,MHT-CET,Instagram,28,6,Mumbai,Joined
+ENQ-00598,Foundation,Referral,95,0,Thane,Not joined
+ENQ-00599,CUET,Google Ads,138,2,Mumbai,Not joined
+ENQ-00600,Foundation,Education Fair,102,1,Mumbai,Not joined
+ENQ-00601,NEET,Referral,31,1,Navi Mumbai,Joined
+ENQ-00602,MHT-CET,Website,83,2,Other,Joined
+ENQ-00603,CUET,Referral,44,2,Other,Not joined
+ENQ-00604,MHT-CET,Website,13,2,Navi Mumbai,Joined
+ENQ-00605,CUET,Instagram,77,1,Kalyan,Not joined
+ENQ-00606,MHT-CET,Instagram,46,1,Mumbai,Not joined
+ENQ-00607,MHT-CET,Website,475,6,Dombivli,Not joined
+ENQ-00608,JEE,Instagram,161,5,Thane,Not joined
+ENQ-00609,MHT-CET,Website,79,0,Thane,Joined
+ENQ-00610,NEET,Walk-in,51,3,Other,Joined
+ENQ-00611,Foundation,Google Ads,47,2,Dombivli,Not joined
+ENQ-00612,MHT-CET,Google Ads,16,3,Mumbai,Not joined
+ENQ-00613,CUET,Referral,8,3,Kalyan,Joined
+ENQ-00614,CUET,Website,18,4,Mumbai,Not joined
+ENQ-00615,NEET,Walk-in,39,0,Mumbai,Not joined
+ENQ-00616,MHT-CET,Referral,5,2,Thane,Joined
+ENQ-00617,MHT-CET,Instagram,24,6,Thane,Not joined
+ENQ-00618,NEET,Google Ads,32,1,Navi Mumbai,Joined
+ENQ-00619,JEE,Google Ads,33,1,Mumbai,Joined
+ENQ-00620,JEE,Google Ads,22,3,Mumbai,Joined
+ENQ-00621,MHT-CET,Google Ads,29,3,Thane,Joined
+ENQ-00622,NEET,Education Fair,208,3,Other,Not joined
+ENQ-00623,CUET,Instagram,76,3,Navi Mumbai,Not joined
+ENQ-00624,NEET,Google Ads,24,3,Dombivli,Not joined
+ENQ-00625,CUET,Referral,38,1,Thane,Joined
+ENQ-00626,NEET,Referral,39,3,Navi Mumbai,Joined
+ENQ-00627,MHT-CET,Referral,20,3,Dombivli,Joined
+ENQ-00628,JEE,Walk-in,19,4,Mumbai,Joined
+ENQ-00629,Foundation,Walk-in,106,1,Thane,Not joined
+ENQ-00630,MHT-CET,Instagram,27,1,Thane,Not joined
+ENQ-00631,CUET,Instagram,14,3,Thane,Not joined
+ENQ-00632,MHT-CET,Referral,39,1,Mumbai,Not joined
+ENQ-00633,JEE,Google Ads,45,0,Mumbai,Not joined
+ENQ-00634,NEET,Website,6,4,Thane,Not joined
+ENQ-00635,JEE,Referral,39,2,Navi Mumbai,Joined
+ENQ-00636,JEE,Referral,92,1,Thane,Joined
+ENQ-00637,MHT-CET,Referral,62,0,Mumbai,Not joined
+ENQ-00638,MHT-CET,Instagram,336,0,Kalyan,Not joined
+ENQ-00639,MHT-CET,Google Ads,133,4,Thane,Not joined
+ENQ-00640,MHT-CET,Instagram,160,2,Thane,Not joined
+ENQ-00641,MHT-CET,Website,578,1,Thane,Joined
+ENQ-00642,MHT-CET,Website,83,2,Thane,Joined
+ENQ-00643,JEE,Referral,47,1,Mumbai,Not joined
+ENQ-00644,JEE,Google Ads,102,0,Thane,Not joined
+ENQ-00645,Foundation,Walk-in,24,1,Thane,Joined
+ENQ-00646,MHT-CET,Google Ads,45,2,Other,Not joined
+ENQ-00647,JEE,Website,22,1,Dombivli,Not joined
+ENQ-00648,Foundation,Google Ads,59,2,Thane,Not joined
+ENQ-00649,MHT-CET,Website,22,2,Mumbai,Joined
+ENQ-00650,JEE,Google Ads,21,2,Mumbai,Joined
+ENQ-00651,NEET,Education Fair,60,1,Dombivli,Not joined
+ENQ-00652,MHT-CET,Referral,35,0,Dombivli,Not joined
+ENQ-00653,MHT-CET,Google Ads,6,0,Thane,Joined
+ENQ-00654,JEE,Website,10,2,Thane,Joined
+ENQ-00655,MHT-CET,Referral,14,3,Mumbai,Joined
+ENQ-00656,NEET,Google Ads,17,1,Dombivli,Not joined
+ENQ-00657,MHT-CET,Walk-in,60,3,Dombivli,Joined
+ENQ-00658,NEET,Referral,50,3,Thane,Joined
+ENQ-00659,Foundation,Instagram,111,0,Navi Mumbai,Not joined
+ENQ-00660,NEET,Instagram,83,0,Thane,Not joined
+ENQ-00661,NEET,Google Ads,112,1,Kalyan,Not joined
+ENQ-00662,MHT-CET,Walk-in,72,0,Dombivli,Not joined
+ENQ-00663,JEE,Walk-in,49,2,Mumbai,Joined
+ENQ-00664,JEE,Instagram,115,0,Thane,Not joined
+ENQ-00665,NEET,Referral,97,4,Navi Mumbai,Joined
+ENQ-00666,MHT-CET,Google Ads,58,2,Mumbai,Joined
+ENQ-00667,MHT-CET,Google Ads,135,3,Dombivli,Not joined
+ENQ-00668,CUET,Instagram,4,3,Mumbai,Joined
+ENQ-00669,NEET,Referral,31,2,Dombivli,Joined
+ENQ-00670,NEET,Referral,30,5,Thane,Joined
+ENQ-00671,JEE,Website,121,6,Thane,Not joined
+ENQ-00672,Foundation,Referral,180,2,Mumbai,Joined
+ENQ-00673,CUET,Walk-in,10,1,Thane,Joined
+ENQ-00674,MHT-CET,Referral,155,2,Thane,Joined
+ENQ-00675,Foundation,Referral,13,1,Kalyan,Joined
+ENQ-00676,NEET,Referral,14,2,Thane,Joined
+ENQ-00677,CUET,Referral,32,2,Thane,Joined
+ENQ-00678,NEET,Google Ads,30,2,Thane,Not joined
+ENQ-00679,JEE,Website,9,3,Thane,Joined
+ENQ-00680,NEET,Walk-in,75,1,Dombivli,Not joined
+ENQ-00681,JEE,Google Ads,77,2,Other,Not joined
+ENQ-00682,JEE,Google Ads,110,1,Thane,Not joined
+ENQ-00683,JEE,Instagram,27,3,Kalyan,Joined
+ENQ-00684,NEET,Referral,39,3,Kalyan,Joined
+ENQ-00685,Foundation,Walk-in,39,0,Other,Not joined
+ENQ-00686,NEET,Website,201,3,Mumbai,Joined
+ENQ-00687,NEET,Instagram,3,1,Thane,Joined
+ENQ-00688,CUET,Website,16,3,Mumbai,Joined
+ENQ-00689,MHT-CET,Walk-in,41,2,Dombivli,Joined
+ENQ-00690,Foundation,Referral,14,2,Kalyan,Joined
+ENQ-00691,NEET,Google Ads,32,3,Mumbai,Joined
+ENQ-00692,MHT-CET,Walk-in,36,4,Thane,Not joined
+ENQ-00693,JEE,Google Ads,22,3,Kalyan,Joined
+ENQ-00694,NEET,Education Fair,43,2,Dombivli,Joined
+ENQ-00695,CUET,Google Ads,73,3,Mumbai,Not joined
+ENQ-00696,Foundation,Instagram,32,2,Kalyan,Not joined
+ENQ-00697,MHT-CET,Google Ads,26,3,Mumbai,Not joined
+ENQ-00698,Foundation,Instagram,35,4,Mumbai,Joined
+ENQ-00699,MHT-CET,Walk-in,40,1,Navi Mumbai,Joined
+ENQ-00700,NEET,Google Ads,8,1,Kalyan,Joined
+ENQ-00701,JEE,Website,63,1,Other,Not joined
+ENQ-00702,NEET,Referral,26,1,Mumbai,Joined
+ENQ-00703,JEE,Walk-in,134,2,Mumbai,Not joined
+ENQ-00704,MHT-CET,Google Ads,71,1,Mumbai,Joined
+ENQ-00705,NEET,Website,123,3,Thane,Joined
+ENQ-00706,Foundation,Referral,15,0,Thane,Joined
+ENQ-00707,MHT-CET,Google Ads,28,1,Thane,Joined
+ENQ-00708,MHT-CET,Instagram,12,3,Mumbai,Joined
+ENQ-00709,NEET,Instagram,21,2,Thane,Joined
+ENQ-00710,NEET,Website,133,2,Mumbai,Joined
+ENQ-00711,CUET,Education Fair,166,4,Dombivli,Not joined
+ENQ-00712,MHT-CET,Instagram,14,6,Thane,Joined
+ENQ-00713,MHT-CET,Instagram,26,2,Navi Mumbai,Not joined
+ENQ-00714,CUET,Instagram,38,0,Dombivli,Not joined
+ENQ-00715,MHT-CET,Google Ads,71,0,Navi Mumbai,Not joined
+ENQ-00716,JEE,Instagram,8,5,Thane,Joined
+ENQ-00717,Foundation,Referral,9,3,Mumbai,Joined
+ENQ-00718,JEE,Education Fair,64,3,Navi Mumbai,Joined
+ENQ-00719,MHT-CET,Instagram,6,3,Mumbai,Joined
+ENQ-00720,CUET,Referral,26,1,Thane,Joined
+ENQ-00721,Foundation,Referral,47,2,Mumbai,Joined
+ENQ-00722,NEET,Google Ads,60,4,Navi Mumbai,Joined
+ENQ-00723,JEE,Walk-in,35,4,Thane,Not joined
+ENQ-00724,CUET,Referral,29,1,Navi Mumbai,Joined
+ENQ-00725,JEE,Instagram,90,3,Thane,Not joined
+ENQ-00726,JEE,Website,53,1,Mumbai,Not joined
+ENQ-00727,JEE,Google Ads,22,5,Dombivli,Not joined
+ENQ-00728,JEE,Instagram,42,1,Thane,Not joined
+ENQ-00729,NEET,Walk-in,58,3,Navi Mumbai,Joined
+ENQ-00730,Foundation,Google Ads,207,1,Mumbai,Not joined
+ENQ-00731,NEET,Instagram,85,3,Mumbai,Joined
+ENQ-00732,JEE,Walk-in,128,3,Dombivli,Joined
+ENQ-00733,JEE,Referral,23,1,Mumbai,Not joined
+ENQ-00734,NEET,Walk-in,25,4,Thane,Joined
+ENQ-00735,JEE,Walk-in,32,4,Dombivli,Joined
+ENQ-00736,MHT-CET,Referral,35,4,Kalyan,Not joined
+ENQ-00737,JEE,Instagram,16,1,Kalyan,Not joined
+ENQ-00738,NEET,Referral,135,3,Thane,Joined
+ENQ-00739,NEET,Website,94,2,Thane,Not joined
+ENQ-00740,NEET,Referral,30,3,Navi Mumbai,Joined
+ENQ-00741,JEE,Instagram,74,2,Thane,Joined
+ENQ-00742,JEE,Google Ads,50,3,Thane,Not joined
+ENQ-00743,MHT-CET,Instagram,80,1,Kalyan,Not joined
+ENQ-00744,JEE,Website,11,2,Thane,Not joined
+ENQ-00745,Foundation,Walk-in,35,1,Thane,Joined
+ENQ-00746,NEET,Google Ads,38,1,Thane,Not joined
+ENQ-00747,NEET,Instagram,73,1,Mumbai,Joined
+ENQ-00748,NEET,Instagram,22,1,Navi Mumbai,Not joined
+ENQ-00749,MHT-CET,Referral,4,3,Dombivli,Joined
+ENQ-00750,MHT-CET,Instagram,14,2,Thane,Joined
+ENQ-00751,NEET,Instagram,38,0,Thane,Joined
+ENQ-00752,NEET,Website,43,3,Navi Mumbai,Joined
+ENQ-00753,JEE,Google Ads,200,4,Mumbai,Not joined
+ENQ-00754,NEET,Instagram,70,4,Mumbai,Joined
+ENQ-00755,MHT-CET,Google Ads,44,4,Other,Not joined
+ENQ-00756,JEE,Google Ads,39,6,Navi Mumbai,Not joined
+ENQ-00757,NEET,Google Ads,115,2,Mumbai,Not joined
+ENQ-00758,CUET,Website,23,5,Other,Not joined
+ENQ-00759,JEE,Website,35,5,Thane,Joined
+ENQ-00760,NEET,Referral,14,1,Other,Joined
+ENQ-00761,MHT-CET,Website,156,4,Mumbai,Joined
+ENQ-00762,JEE,Google Ads,59,4,Mumbai,Not joined
+ENQ-00763,JEE,Instagram,21,3,Other,Joined
+ENQ-00764,JEE,Walk-in,36,4,Mumbai,Not joined
+ENQ-00765,CUET,Instagram,66,2,Mumbai,Not joined
+ENQ-00766,JEE,Google Ads,32,2,Thane,Joined
+ENQ-00767,JEE,Referral,24,3,Navi Mumbai,Joined
+ENQ-00768,JEE,Website,22,3,Navi Mumbai,Not joined
+ENQ-00769,JEE,Google Ads,56,4,Thane,Joined
+ENQ-00770,Foundation,Education Fair,29,4,Kalyan,Not joined
+ENQ-00771,JEE,Instagram,26,3,Navi Mumbai,Joined
+ENQ-00772,Foundation,Google Ads,11,5,Mumbai,Not joined
+ENQ-00773,Foundation,Google Ads,44,1,Thane,Joined
+ENQ-00774,MHT-CET,Instagram,34,5,Mumbai,Joined
+ENQ-00775,JEE,Website,30,0,Thane,Joined
+ENQ-00776,MHT-CET,Walk-in,49,2,Thane,Joined
+ENQ-00777,Foundation,Website,82,0,Mumbai,Not joined
+ENQ-00778,JEE,Referral,79,2,Thane,Joined
+ENQ-00779,MHT-CET,Walk-in,68,2,Thane,Joined
+ENQ-00780,MHT-CET,Instagram,32,0,Navi Mumbai,Joined
+ENQ-00781,NEET,Instagram,24,3,Mumbai,Not joined
+ENQ-00782,CUET,Instagram,15,3,Other,Not joined
+ENQ-00783,NEET,Website,23,1,Dombivli,Joined
+ENQ-00784,Foundation,Walk-in,41,3,Navi Mumbai,Joined
+ENQ-00785,CUET,Instagram,19,1,Other,Not joined
+ENQ-00786,NEET,Website,44,1,Dombivli,Joined
+ENQ-00787,MHT-CET,Website,16,1,Mumbai,Not joined
+ENQ-00788,NEET,Referral,8,3,Kalyan,Joined
+ENQ-00789,MHT-CET,Google Ads,88,3,Thane,Not joined
+ENQ-00790,Foundation,Walk-in,26,3,Kalyan,Joined
+ENQ-00791,JEE,Google Ads,18,4,Mumbai,Not joined
+ENQ-00792,NEET,Instagram,14,3,Thane,Joined
+ENQ-00793,NEET,Website,60,4,Thane,Joined
+ENQ-00794,JEE,Education Fair,149,6,Other,Not joined
+ENQ-00795,JEE,Google Ads,28,2,Mumbai,Joined
+ENQ-00796,NEET,Referral,33,1,Thane,Joined
+ENQ-00797,JEE,Website,112,1,Thane,Not joined
+ENQ-00798,JEE,Walk-in,7,3,Mumbai,Joined
+ENQ-00799,MHT-CET,Website,262,2,Dombivli,Joined
+ENQ-00800,MHT-CET,Website,412,1,Kalyan,Joined
+ENQ-00801,MHT-CET,Education Fair,3,4,Mumbai,Joined
+ENQ-00802,NEET,Referral,37,5,Thane,Not joined
+ENQ-00803,MHT-CET,Instagram,20,1,Thane,Not joined
+ENQ-00804,Foundation,Referral,31,1,Mumbai,Joined
+ENQ-00805,JEE,Instagram,27,1,Dombivli,Not joined
+ENQ-00806,JEE,Instagram,87,2,Kalyan,Not joined
+ENQ-00807,MHT-CET,Walk-in,36,4,Mumbai,Joined
+ENQ-00808,JEE,Website,17,3,Navi Mumbai,Joined
+ENQ-00809,Foundation,Instagram,34,0,Mumbai,Not joined
+ENQ-00810,CUET,Instagram,66,2,Navi Mumbai,Joined
+ENQ-00811,JEE,Instagram,13,0,Mumbai,Joined
+ENQ-00812,JEE,Google Ads,8,2,Kalyan,Not joined
+ENQ-00813,CUET,Website,269,2,Mumbai,Not joined
+ENQ-00814,Foundation,Instagram,22,3,Other,Joined
+ENQ-00815,JEE,Instagram,35,2,Mumbai,Joined
+ENQ-00816,MHT-CET,Referral,28,4,Thane,Joined
+ENQ-00817,MHT-CET,Walk-in,68,0,Thane,Joined
+ENQ-00818,Foundation,Referral,218,3,Mumbai,Not joined
+ENQ-00819,Foundation,Referral,70,0,Navi Mumbai,Joined
+ENQ-00820,NEET,Google Ads,10,1,Navi Mumbai,Not joined
+ENQ-00821,JEE,Walk-in,11,4,Kalyan,Not joined
+ENQ-00822,Foundation,Website,28,3,Thane,Joined
+ENQ-00823,NEET,Instagram,31,1,Kalyan,Joined
+ENQ-00824,MHT-CET,Education Fair,8,2,Kalyan,Joined
+ENQ-00825,MHT-CET,Education Fair,88,3,Mumbai,Joined
+ENQ-00826,JEE,Website,14,5,Mumbai,Joined
+ENQ-00827,Foundation,Referral,167,3,Thane,Not joined
+ENQ-00828,JEE,Instagram,228,0,Mumbai,Not joined
+ENQ-00829,MHT-CET,Google Ads,32,2,Kalyan,Joined
+ENQ-00830,NEET,Website,61,1,Dombivli,Joined
+ENQ-00831,Foundation,Instagram,13,0,Navi Mumbai,Joined
+ENQ-00832,Foundation,Referral,73,3,Thane,Joined
+ENQ-00833,NEET,Referral,25,3,Kalyan,Joined
+ENQ-00834,MHT-CET,Google Ads,14,0,Kalyan,Joined
+ENQ-00835,MHT-CET,Website,31,3,Mumbai,Joined
+ENQ-00836,Foundation,Website,26,3,Dombivli,Joined
+ENQ-00837,MHT-CET,Website,30,3,Thane,Joined
+ENQ-00838,CUET,Walk-in,100,1,Thane,Joined
+ENQ-00839,NEET,Walk-in,19,2,Thane,Joined
+ENQ-00840,Foundation,Instagram,210,0,Thane,Not joined
+ENQ-00841,JEE,Google Ads,11,1,Dombivli,Not joined
+ENQ-00842,MHT-CET,Referral,188,1,Mumbai,Not joined
+ENQ-00843,Foundation,Referral,15,1,Thane,Joined
+ENQ-00844,NEET,Instagram,40,1,Mumbai,Not joined
+ENQ-00845,JEE,Instagram,25,1,Mumbai,Not joined
+ENQ-00846,MHT-CET,Referral,29,4,Mumbai,Joined
+ENQ-00847,NEET,Instagram,87,3,Thane,Joined
+ENQ-00848,MHT-CET,Instagram,168,2,Navi Mumbai,Not joined
+ENQ-00849,JEE,Website,125,5,Thane,Not joined
+ENQ-00850,CUET,Walk-in,28,1,Kalyan,Not joined
+ENQ-00851,JEE,Walk-in,48,2,Thane,Not joined
+ENQ-00852,JEE,Referral,19,4,Kalyan,Joined
+ENQ-00853,MHT-CET,Google Ads,16,2,Dombivli,Not joined
+ENQ-00854,CUET,Walk-in,14,1,Thane,Joined
+ENQ-00855,JEE,Website,27,2,Thane,Not joined
+ENQ-00856,NEET,Google Ads,51,2,Other,Not joined
+ENQ-00857,MHT-CET,Website,7,3,Mumbai,Joined
+ENQ-00858,MHT-CET,Referral,39,2,Navi Mumbai,Joined
+ENQ-00859,NEET,Website,171,2,Thane,Not joined
+ENQ-00860,Foundation,Referral,117,1,Thane,Not joined
+ENQ-00861,MHT-CET,Referral,23,2,Mumbai,Joined
+ENQ-00862,MHT-CET,Referral,11,1,Dombivli,Joined
+ENQ-00863,MHT-CET,Walk-in,63,4,Thane,Joined
+ENQ-00864,Foundation,Instagram,4,3,Kalyan,Joined
+ENQ-00865,JEE,Referral,116,2,Kalyan,Joined
+ENQ-00866,CUET,Instagram,33,3,Thane,Not joined
+ENQ-00867,MHT-CET,Referral,230,0,Thane,Not joined
+ENQ-00868,MHT-CET,Referral,8,2,Thane,Joined
+ENQ-00869,JEE,Google Ads,97,2,Mumbai,Joined
+ENQ-00870,JEE,Instagram,37,2,Navi Mumbai,Not joined
+ENQ-00871,MHT-CET,Website,30,3,Mumbai,Joined
+ENQ-00872,JEE,Referral,11,5,Thane,Joined
+ENQ-00873,CUET,Instagram,71,2,Kalyan,Joined
+ENQ-00874,NEET,Instagram,77,2,Navi Mumbai,Not joined
+ENQ-00875,MHT-CET,Instagram,220,3,Mumbai,Not joined
+ENQ-00876,MHT-CET,Instagram,105,1,Navi Mumbai,Joined
+ENQ-00877,NEET,Walk-in,23,1,Thane,Joined
+ENQ-00878,NEET,Referral,16,5,Kalyan,Joined
+ENQ-00879,Foundation,Referral,11,4,Mumbai,Joined
+ENQ-00880,Foundation,Instagram,164,5,Mumbai,Not joined
+ENQ-00881,NEET,Instagram,19,1,Thane,Joined
+ENQ-00882,Foundation,Instagram,165,0,Navi Mumbai,Not joined
+ENQ-00883,CUET,Referral,67,2,Navi Mumbai,Not joined
+ENQ-00884,NEET,Walk-in,55,5,Mumbai,Not joined
+ENQ-00885,JEE,Referral,30,1,Dombivli,Not joined
+ENQ-00886,NEET,Instagram,76,0,Dombivli,Not joined
+ENQ-00887,NEET,Instagram,40,0,Thane,Not joined
+ENQ-00888,JEE,Google Ads,28,3,Kalyan,Joined
+ENQ-00889,JEE,Instagram,78,3,Mumbai,Not joined
+ENQ-00890,MHT-CET,Instagram,35,3,Other,Joined
+ENQ-00891,NEET,Instagram,19,0,Thane,Joined
+ENQ-00892,CUET,Education Fair,72,3,Thane,Joined
+ENQ-00893,JEE,Website,38,2,Mumbai,Not joined
+ENQ-00894,JEE,Website,64,1,Thane,Joined
+ENQ-00895,MHT-CET,Education Fair,26,1,Kalyan,Not joined
+ENQ-00896,MHT-CET,Instagram,13,2,Mumbai,Joined
+ENQ-00897,NEET,Education Fair,210,1,Thane,Not joined
+ENQ-00898,JEE,Instagram,176,5,Mumbai,Joined
+ENQ-00899,JEE,Website,94,2,Dombivli,Not joined
+ENQ-00900,Foundation,Referral,28,2,Dombivli,Joined
+ENQ-00901,NEET,Walk-in,30,3,Mumbai,Joined
+ENQ-00902,NEET,Google Ads,150,3,Thane,Not joined
+ENQ-00903,JEE,Instagram,29,0,Thane,Not joined
+ENQ-00904,NEET,Education Fair,22,3,Dombivli,Joined
+ENQ-00905,CUET,Walk-in,240,1,Kalyan,Joined
+ENQ-00906,MHT-CET,Website,39,2,Navi Mumbai,Not joined
+ENQ-00907,NEET,Education Fair,217,3,Dombivli,Not joined
+ENQ-00908,JEE,Instagram,11,2,Thane,Not joined
+ENQ-00909,NEET,Google Ads,66,2,Kalyan,Joined
+ENQ-00910,NEET,Referral,289,1,Thane,Not joined
+ENQ-00911,MHT-CET,Website,42,2,Thane,Joined
+ENQ-00912,MHT-CET,Instagram,31,1,Mumbai,Joined
+ENQ-00913,CUET,Referral,13,5,Mumbai,Joined
+ENQ-00914,CUET,Website,113,2,Other,Not joined
+ENQ-00915,CUET,Referral,19,4,Mumbai,Joined
+ENQ-00916,CUET,Instagram,37,2,Dombivli,Not joined
+ENQ-00917,JEE,Instagram,13,4,Kalyan,Joined
+ENQ-00918,JEE,Google Ads,178,0,Kalyan,Not joined
+ENQ-00919,NEET,Instagram,121,1,Other,Not joined
+ENQ-00920,Foundation,Website,39,0,Mumbai,Not joined
+ENQ-00921,JEE,Education Fair,14,0,Mumbai,Joined
+ENQ-00922,MHT-CET,Instagram,174,5,Thane,Not joined
+ENQ-00923,Foundation,Instagram,29,3,Thane,Joined
+ENQ-00924,Foundation,Website,14,3,Dombivli,Joined
+ENQ-00925,JEE,Instagram,8,2,Mumbai,Joined
+ENQ-00926,NEET,Referral,22,2,Mumbai,Joined
+ENQ-00927,JEE,Website,10,3,Thane,Joined
+ENQ-00928,MHT-CET,Referral,22,4,Mumbai,Joined
+ENQ-00929,Foundation,Walk-in,82,3,Kalyan,Not joined
+ENQ-00930,MHT-CET,Website,28,3,Thane,Joined
+ENQ-00931,NEET,Referral,57,1,Kalyan,Not joined
+ENQ-00932,NEET,Instagram,20,6,Navi Mumbai,Joined
+ENQ-00933,NEET,Referral,43,0,Kalyan,Joined
+ENQ-00934,MHT-CET,Google Ads,251,2,Thane,Joined
+ENQ-00935,MHT-CET,Website,29,4,Navi Mumbai,Joined
+ENQ-00936,JEE,Referral,58,1,Thane,Not joined
+ENQ-00937,CUET,Walk-in,9,1,Mumbai,Not joined
+ENQ-00938,JEE,Instagram,171,2,Kalyan,Not joined
+ENQ-00939,MHT-CET,Instagram,26,2,Navi Mumbai,Joined
+ENQ-00940,JEE,Instagram,110,5,Thane,Joined
+ENQ-00941,NEET,Education Fair,36,4,Dombivli,Joined
+ENQ-00942,MHT-CET,Instagram,72,2,Thane,Not joined
+ENQ-00943,JEE,Google Ads,77,6,Navi Mumbai,Not joined
+ENQ-00944,NEET,Instagram,26,3,Other,Joined
+ENQ-00945,NEET,Walk-in,114,4,Navi Mumbai,Not joined
+ENQ-00946,JEE,Referral,20,1,Dombivli,Joined
+ENQ-00947,MHT-CET,Walk-in,85,2,Navi Mumbai,Joined
+ENQ-00948,MHT-CET,Google Ads,28,0,Kalyan,Joined
+ENQ-00949,MHT-CET,Education Fair,56,0,Navi Mumbai,Not joined
+ENQ-00950,NEET,Google Ads,26,3,Kalyan,Joined
+ENQ-00951,Foundation,Instagram,42,0,Thane,Not joined
+ENQ-00952,JEE,Website,15,2,Kalyan,Joined
+ENQ-00953,JEE,Instagram,51,3,Thane,Joined
+ENQ-00954,JEE,Google Ads,42,0,Other,Not joined
+ENQ-00955,CUET,Referral,24,2,Thane,Joined
+ENQ-00956,MHT-CET,Walk-in,38,3,Thane,Joined
+ENQ-00957,MHT-CET,Instagram,46,4,Dombivli,Not joined
+ENQ-00958,Foundation,Instagram,23,1,Thane,Joined
+ENQ-00959,NEET,Instagram,36,6,Mumbai,Joined
+ENQ-00960,Foundation,Google Ads,16,4,Kalyan,Not joined
+ENQ-00961,Foundation,Google Ads,376,3,Thane,Not joined
+ENQ-00962,NEET,Education Fair,111,2,Thane,Joined
+ENQ-00963,JEE,Instagram,52,3,Mumbai,Not joined
+ENQ-00964,JEE,Referral,123,4,Thane,Not joined
+ENQ-00965,CUET,Walk-in,6,1,Thane,Joined
+ENQ-00966,NEET,Referral,4,6,Thane,Joined
+ENQ-00967,CUET,Walk-in,28,4,Mumbai,Joined
+ENQ-00968,JEE,Walk-in,11,2,Mumbai,Joined
+ENQ-00969,Foundation,Referral,32,3,Thane,Joined
+ENQ-00970,JEE,Instagram,49,2,Navi Mumbai,Not joined
+ENQ-00971,NEET,Referral,97,3,Navi Mumbai,Joined
+ENQ-00972,JEE,Website,14,4,Thane,Joined
+ENQ-00973,JEE,Instagram,59,0,Mumbai,Not joined
+ENQ-00974,CUET,Google Ads,41,0,Dombivli,Not joined
+ENQ-00975,NEET,Referral,56,1,Navi Mumbai,Joined
+ENQ-00976,Foundation,Google Ads,25,5,Mumbai,Joined
+ENQ-00977,NEET,Website,151,2,Mumbai,Joined
+ENQ-00978,NEET,Website,37,4,Thane,Joined
+ENQ-00979,Foundation,Website,218,2,Dombivli,Not joined
+ENQ-00980,JEE,Google Ads,19,1,Dombivli,Joined
+ENQ-00981,CUET,Website,82,4,Dombivli,Not joined
+ENQ-00982,MHT-CET,Walk-in,38,2,Thane,Not joined
+ENQ-00983,MHT-CET,Instagram,30,2,Mumbai,Not joined
+ENQ-00984,NEET,Website,74,0,Thane,Not joined
+ENQ-00985,JEE,Instagram,30,0,Mumbai,Joined
+ENQ-00986,CUET,Instagram,3,1,Mumbai,Not joined
+ENQ-00987,NEET,Instagram,2,2,Navi Mumbai,Joined
+ENQ-00988,JEE,Referral,135,3,Thane,Joined
+ENQ-00989,NEET,Instagram,130,1,Dombivli,Not joined
+ENQ-00990,MHT-CET,Website,243,0,Thane,Not joined
+ENQ-00991,Foundation,Google Ads,40,1,Thane,Joined
+ENQ-00992,MHT-CET,Google Ads,12,2,Dombivli,Joined
+ENQ-00993,MHT-CET,Walk-in,27,6,Kalyan,Not joined
+ENQ-00994,JEE,Referral,41,2,Mumbai,Joined
+ENQ-00995,CUET,Referral,16,0,Navi Mumbai,Not joined
+ENQ-00996,NEET,Referral,194,2,Thane,Joined
+ENQ-00997,Foundation,Website,340,5,Thane,Not joined
+ENQ-00998,JEE,Instagram,64,3,Mumbai,Joined
+ENQ-00999,CUET,Education Fair,40,4,Mumbai,Joined
+ENQ-01000,NEET,Instagram,12,5,Navi Mumbai,Not joined
+ENQ-01001,JEE,Google Ads,176,3,Thane,Joined
+ENQ-01002,NEET,Referral,43,6,Kalyan,Not joined
+ENQ-01003,JEE,Instagram,31,0,Kalyan,Joined
+ENQ-01004,JEE,Website,64,4,Thane,Joined
+ENQ-01005,Foundation,Instagram,23,4,Thane,Joined
+ENQ-01006,NEET,Website,47,5,Mumbai,Joined
+ENQ-01007,CUET,Referral,10,2,Kalyan,Joined
+ENQ-01008,NEET,Instagram,114,3,Navi Mumbai,Not joined
+ENQ-01009,MHT-CET,Instagram,37,1,Kalyan,Not joined
+ENQ-01010,NEET,Website,122,3,Mumbai,Not joined
+ENQ-01011,MHT-CET,Walk-in,33,2,Thane,Joined
+ENQ-01012,Foundation,Google Ads,36,3,Navi Mumbai,Joined
+ENQ-01013,NEET,Website,13,3,Thane,Joined
+ENQ-01014,CUET,Website,83,2,Kalyan,Joined
+ENQ-01015,NEET,Walk-in,18,1,Thane,Joined
+ENQ-01016,JEE,Website,25,1,Thane,Joined
+ENQ-01017,MHT-CET,Google Ads,40,3,Mumbai,Joined
+ENQ-01018,MHT-CET,Instagram,45,3,Mumbai,Joined
+ENQ-01019,JEE,Walk-in,8,3,Navi Mumbai,Joined
+ENQ-01020,NEET,Instagram,32,1,Mumbai,Not joined
+ENQ-01021,MHT-CET,Walk-in,86,4,Dombivli,Not joined
+ENQ-01022,MHT-CET,Website,28,3,Dombivli,Joined
+ENQ-01023,CUET,Referral,33,0,Dombivli,Not joined
+ENQ-01024,Foundation,Referral,47,1,Navi Mumbai,Not joined
+ENQ-01025,MHT-CET,Walk-in,36,2,Navi Mumbai,Joined
+ENQ-01026,NEET,Instagram,15,2,Navi Mumbai,Joined
+ENQ-01027,CUET,Walk-in,39,0,Mumbai,Joined
+ENQ-01028,NEET,Google Ads,104,1,Mumbai,Joined
+ENQ-01029,MHT-CET,Website,15,0,Navi Mumbai,Joined
+ENQ-01030,NEET,Walk-in,28,0,Thane,Joined
+ENQ-01031,Foundation,Google Ads,11,1,Thane,Joined
+ENQ-01032,MHT-CET,Instagram,99,4,Dombivli,Joined
+ENQ-01033,Foundation,Walk-in,37,2,Thane,Joined
+ENQ-01034,CUET,Instagram,18,2,Navi Mumbai,Joined
+ENQ-01035,NEET,Education Fair,44,3,Navi Mumbai,Joined
+ENQ-01036,Foundation,Website,13,2,Thane,Not joined
+ENQ-01037,NEET,Website,15,1,Dombivli,Not joined
+ENQ-01038,NEET,Instagram,10,1,Thane,Joined
+ENQ-01039,NEET,Instagram,15,1,Dombivli,Joined
+ENQ-01040,JEE,Website,147,3,Kalyan,Joined
+ENQ-01041,JEE,Walk-in,20,2,Thane,Joined
+ENQ-01042,MHT-CET,Google Ads,63,2,Thane,Joined
+ENQ-01043,MHT-CET,Website,18,2,Mumbai,Not joined
+ENQ-01044,MHT-CET,Referral,83,6,Mumbai,Joined
+ENQ-01045,JEE,Website,15,1,Thane,Not joined
+ENQ-01046,NEET,Education Fair,42,2,Other,Joined
+ENQ-01047,JEE,Referral,43,2,Thane,Not joined
+ENQ-01048,MHT-CET,Website,369,3,Dombivli,Joined
+ENQ-01049,MHT-CET,Google Ads,74,3,Thane,Not joined
+ENQ-01050,JEE,Instagram,23,3,Other,Not joined
+ENQ-01051,MHT-CET,Google Ads,78,1,Thane,Not joined
+ENQ-01052,JEE,Instagram,308,2,Mumbai,Not joined
+ENQ-01053,NEET,Website,9,4,Navi Mumbai,Joined
+ENQ-01054,JEE,Google Ads,18,2,Thane,Joined
+ENQ-01055,NEET,Website,32,6,Dombivli,Not joined
+ENQ-01056,MHT-CET,Referral,27,2,Thane,Joined
+ENQ-01057,CUET,Website,29,2,Navi Mumbai,Not joined
+ENQ-01058,JEE,Instagram,12,2,Navi Mumbai,Joined
+ENQ-01059,Foundation,Instagram,154,2,Navi Mumbai,Joined
+ENQ-01060,MHT-CET,Walk-in,10,4,Thane,Joined
+ENQ-01061,CUET,Referral,33,1,Thane,Joined
+ENQ-01062,Foundation,Referral,109,2,Thane,Not joined
+ENQ-01063,NEET,Instagram,39,3,Mumbai,Joined
+ENQ-01064,Foundation,Google Ads,16,4,Thane,Joined
+ENQ-01065,NEET,Walk-in,11,3,Other,Joined
+ENQ-01066,CUET,Referral,33,5,Mumbai,Joined
+ENQ-01067,NEET,Referral,20,4,Navi Mumbai,Not joined
+ENQ-01068,MHT-CET,Instagram,49,2,Mumbai,Not joined
+ENQ-01069,JEE,Website,11,4,Thane,Not joined
+ENQ-01070,NEET,Referral,88,5,Mumbai,Joined
+ENQ-01071,MHT-CET,Instagram,45,1,Thane,Joined
+ENQ-01072,Foundation,Education Fair,48,3,Mumbai,Joined
+ENQ-01073,NEET,Google Ads,159,1,Mumbai,Not joined
+ENQ-01074,CUET,Website,27,3,Mumbai,Joined
+ENQ-01075,MHT-CET,Google Ads,20,0,Other,Not joined
+ENQ-01076,NEET,Google Ads,24,3,Thane,Not joined
+ENQ-01077,Foundation,Walk-in,34,2,Mumbai,Joined
+ENQ-01078,NEET,Website,37,2,Thane,Not joined
+ENQ-01079,Foundation,Website,18,0,Mumbai,Joined
+ENQ-01080,NEET,Walk-in,6,3,Kalyan,Joined
+ENQ-01081,JEE,Instagram,24,2,Thane,Joined
+ENQ-01082,CUET,Instagram,57,3,Navi Mumbai,Joined
+ENQ-01083,CUET,Website,46,1,Mumbai,Not joined
+ENQ-01084,MHT-CET,Google Ads,126,1,Thane,Not joined
+ENQ-01085,CUET,Website,259,2,Other,Not joined
+ENQ-01086,MHT-CET,Walk-in,83,5,Mumbai,Not joined
+ENQ-01087,MHT-CET,Instagram,150,1,Kalyan,Not joined
+ENQ-01088,MHT-CET,Referral,84,3,Mumbai,Not joined
+ENQ-01089,NEET,Referral,205,0,Other,Not joined
+ENQ-01090,NEET,Google Ads,235,3,Thane,Joined
+ENQ-01091,JEE,Google Ads,100,1,Mumbai,Not joined
+ENQ-01092,Foundation,Google Ads,79,2,Kalyan,Not joined
+ENQ-01093,NEET,Google Ads,33,2,Mumbai,Joined
+ENQ-01094,NEET,Education Fair,39,0,Mumbai,Joined
+ENQ-01095,Foundation,Referral,29,2,Other,Joined
+ENQ-01096,NEET,Instagram,73,2,Navi Mumbai,Not joined
+ENQ-01097,JEE,Instagram,20,2,Kalyan,Not joined
+ENQ-01098,MHT-CET,Walk-in,34,6,Navi Mumbai,Joined
+ENQ-01099,MHT-CET,Walk-in,4,2,Dombivli,Joined
+ENQ-01100,JEE,Instagram,208,5,Dombivli,Not joined
+ENQ-01101,JEE,Education Fair,33,2,Navi Mumbai,Not joined
+ENQ-01102,NEET,Instagram,62,0,Thane,Not joined
+ENQ-01103,MHT-CET,Education Fair,162,1,Thane,Not joined
+ENQ-01104,MHT-CET,Website,54,2,Navi Mumbai,Not joined
+ENQ-01105,JEE,Website,160,1,Dombivli,Not joined
+ENQ-01106,MHT-CET,Website,12,4,Mumbai,Not joined
+ENQ-01107,JEE,Walk-in,394,3,Thane,Not joined
+ENQ-01108,NEET,Website,114,2,Thane,Joined
+ENQ-01109,CUET,Instagram,49,2,Mumbai,Joined
+ENQ-01110,JEE,Google Ads,157,2,Dombivli,Not joined
+ENQ-01111,JEE,Walk-in,13,3,Thane,Not joined
+ENQ-01112,NEET,Walk-in,31,1,Navi Mumbai,Joined
+ENQ-01113,Foundation,Website,159,1,Kalyan,Joined
+ENQ-01114,CUET,Website,7,1,Other,Not joined
+ENQ-01115,CUET,Referral,69,1,Thane,Not joined
+ENQ-01116,JEE,Website,67,3,Other,Joined
+ENQ-01117,JEE,Instagram,263,0,Navi Mumbai,Not joined
+ENQ-01118,MHT-CET,Website,9,1,Kalyan,Joined
+ENQ-01119,NEET,Walk-in,187,4,Thane,Joined
+ENQ-01120,MHT-CET,Walk-in,24,6,Mumbai,Joined
+ENQ-01121,MHT-CET,Instagram,26,2,Navi Mumbai,Not joined
+ENQ-01122,JEE,Walk-in,13,2,Mumbai,Joined
+ENQ-01123,MHT-CET,Walk-in,14,3,Mumbai,Joined
+ENQ-01124,JEE,Referral,59,0,Navi Mumbai,Not joined
+ENQ-01125,NEET,Instagram,14,2,Navi Mumbai,Joined
+ENQ-01126,Foundation,Instagram,82,0,Thane,Not joined
+ENQ-01127,Foundation,Referral,22,2,Mumbai,Joined
+ENQ-01128,MHT-CET,Instagram,13,6,Thane,Joined
+ENQ-01129,MHT-CET,Website,24,3,Dombivli,Joined
+ENQ-01130,CUET,Google Ads,56,6,Other,Joined
+ENQ-01131,CUET,Referral,31,3,Thane,Joined
+ENQ-01132,Foundation,Google Ads,42,3,Thane,Not joined
+ENQ-01133,JEE,Instagram,78,3,Thane,Joined
+ENQ-01134,MHT-CET,Instagram,113,3,Mumbai,Joined
+ENQ-01135,CUET,Website,30,2,Dombivli,Joined
+ENQ-01136,NEET,Website,15,1,Mumbai,Joined
+ENQ-01137,NEET,Google Ads,43,2,Thane,Joined
+ENQ-01138,NEET,Instagram,63,1,Thane,Not joined
+ENQ-01139,JEE,Website,10,2,Thane,Not joined
+ENQ-01140,MHT-CET,Walk-in,17,1,Dombivli,Joined
+ENQ-01141,NEET,Walk-in,20,2,Navi Mumbai,Joined
+ENQ-01142,MHT-CET,Instagram,33,1,Navi Mumbai,Not joined
+ENQ-01143,MHT-CET,Education Fair,20,1,Mumbai,Not joined
+ENQ-01144,MHT-CET,Instagram,79,2,Other,Not joined
+ENQ-01145,NEET,Google Ads,9,1,Mumbai,Joined
+ENQ-01146,NEET,Website,9,5,Dombivli,Joined
+ENQ-01147,MHT-CET,Website,29,2,Dombivli,Joined
+ENQ-01148,MHT-CET,Website,34,2,Mumbai,Joined
+ENQ-01149,NEET,Google Ads,10,0,Dombivli,Not joined
+ENQ-01150,MHT-CET,Instagram,23,4,Thane,Joined
+ENQ-01151,JEE,Instagram,28,3,Navi Mumbai,Joined
+ENQ-01152,MHT-CET,Referral,28,2,Thane,Joined
+ENQ-01153,JEE,Walk-in,47,1,Mumbai,Joined
+ENQ-01154,JEE,Instagram,22,3,Thane,Joined
+ENQ-01155,Foundation,Instagram,165,5,Thane,Not joined
+ENQ-01156,JEE,Walk-in,64,2,Thane,Joined
+ENQ-01157,JEE,Instagram,19,1,Mumbai,Not joined
+ENQ-01158,JEE,Instagram,44,0,Navi Mumbai,Not joined
+ENQ-01159,NEET,Google Ads,46,0,Mumbai,Not joined
+ENQ-01160,MHT-CET,Walk-in,128,3,Mumbai,Joined
+ENQ-01161,JEE,Education Fair,23,6,Other,Not joined
+ENQ-01162,MHT-CET,Education Fair,84,6,Other,Not joined
+ENQ-01163,MHT-CET,Instagram,42,3,Thane,Joined
+ENQ-01164,JEE,Website,167,1,Mumbai,Joined
+ENQ-01165,JEE,Website,138,6,Navi Mumbai,Not joined
+ENQ-01166,MHT-CET,Website,49,1,Kalyan,Joined
+ENQ-01167,MHT-CET,Instagram,32,1,Mumbai,Not joined
+ENQ-01168,Foundation,Instagram,65,3,Kalyan,Not joined
+ENQ-01169,MHT-CET,Instagram,34,0,Thane,Not joined
+ENQ-01170,JEE,Website,200,4,Mumbai,Not joined
+ENQ-01171,NEET,Education Fair,44,6,Kalyan,Not joined
+ENQ-01172,MHT-CET,Website,28,3,Navi Mumbai,Not joined
+ENQ-01173,NEET,Website,26,3,Dombivli,Joined
+ENQ-01174,MHT-CET,Education Fair,13,2,Thane,Not joined
+ENQ-01175,Foundation,Website,69,0,Thane,Joined
+ENQ-01176,MHT-CET,Instagram,19,4,Thane,Joined
+ENQ-01177,NEET,Google Ads,115,3,Thane,Joined
+ENQ-01178,NEET,Walk-in,12,4,Thane,Joined
+ENQ-01179,JEE,Instagram,46,0,Mumbai,Joined
+ENQ-01180,JEE,Referral,121,1,Navi Mumbai,Joined
+ENQ-01181,MHT-CET,Google Ads,5,2,Navi Mumbai,Not joined
+ENQ-01182,JEE,Walk-in,275,3,Mumbai,Not joined
+ENQ-01183,JEE,Referral,27,3,Thane,Not joined
+ENQ-01184,JEE,Instagram,46,5,Kalyan,Joined
+ENQ-01185,JEE,Instagram,70,1,Thane,Not joined
+ENQ-01186,MHT-CET,Instagram,81,2,Dombivli,Joined
+ENQ-01187,NEET,Website,52,0,Thane,Joined
+ENQ-01188,CUET,Google Ads,104,1,Navi Mumbai,Not joined
+ENQ-01189,JEE,Instagram,66,2,Dombivli,Not joined
+ENQ-01190,MHT-CET,Walk-in,215,3,Navi Mumbai,Not joined
+ENQ-01191,NEET,Instagram,66,2,Navi Mumbai,Not joined
+ENQ-01192,NEET,Instagram,261,2,Kalyan,Not joined
+ENQ-01193,MHT-CET,Referral,95,3,Thane,Joined
+ENQ-01194,CUET,Website,7,4,Kalyan,Joined
+ENQ-01195,MHT-CET,Website,483,1,Dombivli,Not joined
+ENQ-01196,JEE,Walk-in,23,2,Other,Joined
+ENQ-01197,JEE,Referral,167,3,Mumbai,Joined
+ENQ-01198,MHT-CET,Instagram,41,3,Mumbai,Not joined
+ENQ-01199,NEET,Instagram,111,4,Kalyan,Joined
+ENQ-01200,MHT-CET,Google Ads,21,1,Navi Mumbai,Joined
+ENQ-01201,Foundation,Website,73,2,Thane,Joined
+ENQ-01202,Foundation,Google Ads,32,4,Thane,Joined
+ENQ-01203,MHT-CET,Google Ads,181,2,Thane,Joined
+ENQ-01204,MHT-CET,Website,61,2,Mumbai,Joined
+ENQ-01205,JEE,Google Ads,98,6,Thane,Not joined
+ENQ-01206,JEE,Referral,5,0,Thane,Joined
+ENQ-01207,Foundation,Instagram,37,3,Thane,Joined
+ENQ-01208,NEET,Instagram,60,4,Other,Not joined
+ENQ-01209,NEET,Instagram,50,1,Thane,Joined
+ENQ-01210,NEET,Instagram,101,3,Thane,Not joined
+ENQ-01211,MHT-CET,Walk-in,29,2,Mumbai,Joined
+ENQ-01212,MHT-CET,Website,42,4,Thane,Joined
+ENQ-01213,Foundation,Google Ads,124,4,Other,Not joined
+ENQ-01214,NEET,Referral,5,4,Dombivli,Joined
+ENQ-01215,NEET,Instagram,71,0,Mumbai,Not joined
+ENQ-01216,Foundation,Website,29,3,Mumbai,Joined
+ENQ-01217,NEET,Walk-in,17,5,Mumbai,Joined
+ENQ-01218,Foundation,Instagram,56,3,Thane,Not joined
+ENQ-01219,MHT-CET,Walk-in,130,3,Thane,Not joined
+ENQ-01220,JEE,Walk-in,109,0,Thane,Not joined
+ENQ-01221,JEE,Walk-in,36,4,Thane,Joined
+ENQ-01222,JEE,Google Ads,93,0,Navi Mumbai,Not joined
+ENQ-01223,MHT-CET,Website,92,1,Thane,Joined
+ENQ-01224,Foundation,Website,37,5,Thane,Joined
+ENQ-01225,JEE,Instagram,21,5,Mumbai,Joined
+ENQ-01226,MHT-CET,Google Ads,22,6,Mumbai,Joined
+ENQ-01227,NEET,Website,90,2,Thane,Joined
+ENQ-01228,NEET,Instagram,39,1,Thane,Not joined
+ENQ-01229,CUET,Website,15,2,Thane,Joined
+ENQ-01230,JEE,Referral,8,0,Thane,Joined
+ENQ-01231,JEE,Referral,89,4,Dombivli,Joined
+ENQ-01232,Foundation,Instagram,24,2,Dombivli,Joined
+ENQ-01233,JEE,Referral,55,2,Mumbai,Joined
+ENQ-01234,MHT-CET,Instagram,131,0,Mumbai,Joined
+ENQ-01235,JEE,Instagram,12,2,Kalyan,Joined
+ENQ-01236,JEE,Instagram,39,4,Navi Mumbai,Not joined
+ENQ-01237,JEE,Education Fair,34,3,Thane,Joined
+ENQ-01238,NEET,Walk-in,58,0,Thane,Not joined
+ENQ-01239,JEE,Walk-in,131,1,Mumbai,Not joined
+ENQ-01240,JEE,Walk-in,11,2,Navi Mumbai,Joined
+ENQ-01241,MHT-CET,Google Ads,69,0,Thane,Not joined
+ENQ-01242,NEET,Referral,108,5,Thane,Not joined
+ENQ-01243,NEET,Google Ads,34,3,Mumbai,Not joined
+ENQ-01244,JEE,Walk-in,35,0,Thane,Not joined
+ENQ-01245,NEET,Instagram,60,3,Mumbai,Joined
+ENQ-01246,NEET,Referral,56,2,Navi Mumbai,Joined
+ENQ-01247,Foundation,Walk-in,70,1,Mumbai,Not joined
+ENQ-01248,JEE,Google Ads,69,2,Thane,Not joined
+ENQ-01249,MHT-CET,Google Ads,16,0,Thane,Joined
+ENQ-01250,CUET,Referral,104,2,Dombivli,Not joined
+ENQ-01251,JEE,Education Fair,123,4,Mumbai,Not joined
+ENQ-01252,JEE,Referral,48,5,Thane,Joined
+ENQ-01253,JEE,Walk-in,10,2,Thane,Not joined
+ENQ-01254,Foundation,Referral,36,3,Dombivli,Joined
+ENQ-01255,JEE,Instagram,49,1,Kalyan,Not joined
+ENQ-01256,MHT-CET,Google Ads,14,2,Dombivli,Joined
+ENQ-01257,MHT-CET,Instagram,29,1,Navi Mumbai,Joined
+ENQ-01258,MHT-CET,Walk-in,11,2,Mumbai,Joined
+ENQ-01259,Foundation,Referral,72,1,Mumbai,Joined
+ENQ-01260,CUET,Instagram,47,5,Thane,Joined
+ENQ-01261,JEE,Instagram,8,4,Navi Mumbai,Joined
+ENQ-01262,NEET,Website,56,1,Navi Mumbai,Not joined
+ENQ-01263,NEET,Instagram,38,3,Thane,Joined
+ENQ-01264,CUET,Referral,66,0,Dombivli,Not joined
+ENQ-01265,Foundation,Walk-in,28,3,Mumbai,Joined
+ENQ-01266,MHT-CET,Instagram,19,1,Thane,Joined
+ENQ-01267,JEE,Instagram,19,1,Mumbai,Not joined
+ENQ-01268,CUET,Website,24,3,Dombivli,Joined
+ENQ-01269,NEET,Education Fair,41,2,Dombivli,Joined
+ENQ-01270,NEET,Instagram,47,2,Mumbai,Joined
+ENQ-01271,CUET,Education Fair,34,2,Other,Joined
+ENQ-01272,NEET,Referral,27,0,Dombivli,Not joined
+ENQ-01273,NEET,Website,29,0,Dombivli,Not joined
+ENQ-01274,Foundation,Website,438,3,Dombivli,Joined
+ENQ-01275,JEE,Website,19,3,Mumbai,Joined
+ENQ-01276,NEET,Google Ads,24,0,Kalyan,Not joined
+ENQ-01277,JEE,Referral,924,2,Navi Mumbai,Joined
+ENQ-01278,JEE,Referral,60,3,Kalyan,Joined
+ENQ-01279,MHT-CET,Walk-in,11,3,Thane,Joined
+ENQ-01280,Foundation,Instagram,90,4,Kalyan,Not joined
+ENQ-01281,NEET,Website,17,2,Other,Not joined
+ENQ-01282,NEET,Instagram,96,2,Mumbai,Not joined
+ENQ-01283,NEET,Walk-in,33,2,Other,Joined
+ENQ-01284,Foundation,Instagram,27,1,Mumbai,Joined
+ENQ-01285,CUET,Instagram,187,0,Thane,Not joined
+ENQ-01286,CUET,Website,69,0,Thane,Joined
+ENQ-01287,NEET,Website,102,4,Kalyan,Not joined
+ENQ-01288,NEET,Referral,61,1,Navi Mumbai,Not joined
+ENQ-01289,NEET,Instagram,27,3,Mumbai,Not joined
+ENQ-01290,Foundation,Referral,72,2,Navi Mumbai,Not joined
+ENQ-01291,NEET,Walk-in,128,2,Mumbai,Not joined
+ENQ-01292,MHT-CET,Website,46,4,Mumbai,Joined
+ENQ-01293,Foundation,Referral,224,3,Dombivli,Joined
+ENQ-01294,NEET,Referral,91,0,Kalyan,Joined
+ENQ-01295,NEET,Referral,49,3,Kalyan,Joined
+ENQ-01296,NEET,Education Fair,51,2,Navi Mumbai,Joined
+ENQ-01297,JEE,Website,46,2,Other,Joined
+ENQ-01298,JEE,Referral,12,3,Thane,Joined
+ENQ-01299,MHT-CET,Referral,37,3,Thane,Joined
+ENQ-01300,NEET,Instagram,50,1,Thane,Joined
+ENQ-01301,JEE,Google Ads,27,6,Navi Mumbai,Not joined
+ENQ-01302,Foundation,Walk-in,56,3,Navi Mumbai,Joined
+ENQ-01303,MHT-CET,Walk-in,41,3,Kalyan,Joined
+ENQ-01304,NEET,Education Fair,84,0,Mumbai,Not joined
+ENQ-01305,MHT-CET,Website,76,1,Thane,Not joined
+ENQ-01306,CUET,Instagram,47,2,Navi Mumbai,Not joined
+ENQ-01307,Foundation,Instagram,11,3,Other,Joined
+ENQ-01308,MHT-CET,Instagram,222,2,Thane,Not joined
+ENQ-01309,JEE,Referral,35,3,Thane,Not joined
+ENQ-01310,CUET,Instagram,37,1,Thane,Not joined
+ENQ-01311,NEET,Google Ads,29,3,Mumbai,Not joined
+ENQ-01312,CUET,Google Ads,25,4,Thane,Joined
+ENQ-01313,Foundation,Referral,175,3,Mumbai,Not joined
+ENQ-01314,JEE,Website,151,3,Navi Mumbai,Not joined
+ENQ-01315,JEE,Walk-in,62,4,Mumbai,Joined
+ENQ-01316,MHT-CET,Instagram,37,0,Mumbai,Joined
+ENQ-01317,Foundation,Website,73,3,Thane,Joined
+ENQ-01318,JEE,Instagram,43,5,Dombivli,Joined
+ENQ-01319,MHT-CET,Instagram,34,2,Mumbai,Joined
+ENQ-01320,MHT-CET,Walk-in,56,1,Mumbai,Joined
+ENQ-01321,NEET,Instagram,27,6,Thane,Joined
+ENQ-01322,NEET,Referral,51,1,Navi Mumbai,Joined
+ENQ-01323,JEE,Website,49,1,Dombivli,Joined
+ENQ-01324,MHT-CET,Google Ads,72,1,Thane,Not joined
+ENQ-01325,NEET,Website,22,2,Thane,Joined
+ENQ-01326,MHT-CET,Google Ads,79,2,Thane,Joined
+ENQ-01327,NEET,Referral,17,2,Navi Mumbai,Not joined
+ENQ-01328,Foundation,Google Ads,23,5,Other,Not joined
+ENQ-01329,NEET,Referral,24,2,Mumbai,Joined
+ENQ-01330,JEE,Instagram,15,2,Mumbai,Not joined
+ENQ-01331,MHT-CET,Google Ads,106,4,Kalyan,Joined
+ENQ-01332,NEET,Walk-in,16,4,Kalyan,Joined
+ENQ-01333,Foundation,Instagram,21,1,Thane,Not joined
+ENQ-01334,CUET,Instagram,133,0,Thane,Not joined
+ENQ-01335,CUET,Walk-in,24,3,Mumbai,Joined
+ENQ-01336,MHT-CET,Walk-in,34,4,Kalyan,Joined
+ENQ-01337,JEE,Referral,15,2,Kalyan,Joined
+ENQ-01338,Foundation,Google Ads,89,1,Kalyan,Not joined
+ENQ-01339,MHT-CET,Walk-in,90,3,Dombivli,Joined
+ENQ-01340,NEET,Referral,82,3,Thane,Not joined
+ENQ-01341,JEE,Walk-in,67,2,Mumbai,Joined
+ENQ-01342,MHT-CET,Google Ads,43,4,Thane,Not joined
+ENQ-01343,NEET,Instagram,25,3,Dombivli,Not joined
+ENQ-01344,Foundation,Instagram,19,3,Navi Mumbai,Not joined
+ENQ-01345,CUET,Referral,138,3,Thane,Not joined
+ENQ-01346,Foundation,Website,84,3,Thane,Joined
+ENQ-01347,NEET,Google Ads,21,2,Kalyan,Joined
+ENQ-01348,NEET,Referral,42,2,Kalyan,Joined
+ENQ-01349,NEET,Website,30,3,Kalyan,Joined
+ENQ-01350,JEE,Walk-in,14,3,Thane,Joined
+ENQ-01351,MHT-CET,Instagram,48,2,Dombivli,Joined
+ENQ-01352,MHT-CET,Instagram,27,1,Kalyan,Not joined
+ENQ-01353,NEET,Instagram,16,3,Navi Mumbai,Joined
+ENQ-01354,NEET,Walk-in,10,3,Navi Mumbai,Joined
+ENQ-01355,MHT-CET,Referral,9,2,Dombivli,Joined
+ENQ-01356,JEE,Walk-in,28,2,Other,Joined
+ENQ-01357,Foundation,Referral,37,1,Navi Mumbai,Joined
+ENQ-01358,NEET,Referral,18,5,Mumbai,Joined
+ENQ-01359,MHT-CET,Website,75,4,Mumbai,Not joined
+ENQ-01360,JEE,Website,38,2,Dombivli,Joined
+ENQ-01361,MHT-CET,Walk-in,70,2,Navi Mumbai,Not joined
+ENQ-01362,NEET,Walk-in,34,3,Thane,Joined
+ENQ-01363,Foundation,Referral,19,2,Thane,Joined
+ENQ-01364,JEE,Referral,45,6,Dombivli,Not joined
+ENQ-01365,NEET,Walk-in,12,0,Dombivli,Joined
+ENQ-01366,Foundation,Walk-in,68,0,Other,Not joined
+ENQ-01367,JEE,Website,17,2,Mumbai,Joined
+ENQ-01368,JEE,Website,97,1,Kalyan,Not joined
+ENQ-01369,JEE,Instagram,29,3,Dombivli,Joined
+ENQ-01370,NEET,Referral,111,3,Mumbai,Joined
+ENQ-01371,JEE,Google Ads,14,1,Thane,Joined
+ENQ-01372,CUET,Instagram,21,2,Other,Not joined
+ENQ-01373,NEET,Google Ads,58,3,Thane,Joined
+ENQ-01374,MHT-CET,Instagram,123,4,Navi Mumbai,Not joined
+ENQ-01375,CUET,Referral,197,2,Navi Mumbai,Joined
+ENQ-01376,JEE,Referral,42,1,Kalyan,Not joined
+ENQ-01377,MHT-CET,Instagram,232,2,Thane,Not joined
+ENQ-01378,MHT-CET,Google Ads,31,2,Kalyan,Not joined
+ENQ-01379,Foundation,Referral,115,3,Thane,Joined
+ENQ-01380,NEET,Education Fair,17,2,Dombivli,Joined
+ENQ-01381,NEET,Walk-in,60,1,Thane,Not joined
+ENQ-01382,JEE,Google Ads,4,3,Kalyan,Not joined
+ENQ-01383,Foundation,Google Ads,14,2,Kalyan,Joined
+ENQ-01384,CUET,Referral,63,1,Thane,Not joined
+ENQ-01385,CUET,Instagram,12,2,Thane,Joined
+ENQ-01386,JEE,Website,61,5,Kalyan,Not joined
+ENQ-01387,MHT-CET,Referral,96,3,Thane,Joined
+ENQ-01388,NEET,Google Ads,25,1,Thane,Not joined
+ENQ-01389,CUET,Referral,16,3,Mumbai,Joined
+ENQ-01390,JEE,Walk-in,26,1,Other,Joined
+ENQ-01391,CUET,Instagram,16,2,Navi Mumbai,Joined
+ENQ-01392,MHT-CET,Website,37,2,Mumbai,Not joined
+ENQ-01393,JEE,Education Fair,45,1,Other,Not joined
+ENQ-01394,JEE,Instagram,30,2,Mumbai,Joined
+ENQ-01395,MHT-CET,Website,198,5,Mumbai,Joined
+ENQ-01396,JEE,Google Ads,20,1,Mumbai,Joined
+ENQ-01397,Foundation,Instagram,152,4,Mumbai,Joined
+ENQ-01398,CUET,Instagram,15,3,Mumbai,Joined
+ENQ-01399,Foundation,Website,43,2,Kalyan,Joined
+ENQ-01400,NEET,Website,124,1,Thane,Not joined
+ENQ-01401,NEET,Instagram,118,1,Kalyan,Not joined
+ENQ-01402,JEE,Google Ads,27,1,Thane,Joined
+ENQ-01403,CUET,Referral,69,2,Mumbai,Joined
+ENQ-01404,NEET,Google Ads,60,6,Thane,Joined
+ENQ-01405,JEE,Google Ads,24,4,Navi Mumbai,Joined
+ENQ-01406,NEET,Google Ads,73,0,Kalyan,Joined
+ENQ-01407,CUET,Referral,237,1,Mumbai,Not joined
+ENQ-01408,JEE,Walk-in,63,1,Thane,Not joined
+ENQ-01409,MHT-CET,Referral,69,6,Thane,Not joined
+ENQ-01410,MHT-CET,Instagram,77,1,Dombivli,Not joined
+ENQ-01411,MHT-CET,Website,10,1,Thane,Joined
+ENQ-01412,CUET,Instagram,63,3,Kalyan,Joined
+ENQ-01413,MHT-CET,Referral,15,2,Mumbai,Joined
+ENQ-01414,CUET,Instagram,23,1,Thane,Not joined
+ENQ-01415,JEE,Walk-in,315,3,Kalyan,Not joined
+ENQ-01416,MHT-CET,Instagram,32,0,Mumbai,Not joined
+ENQ-01417,Foundation,Website,20,0,Thane,Joined
+ENQ-01418,Foundation,Google Ads,121,0,Other,Not joined
+ENQ-01419,MHT-CET,Instagram,16,2,Thane,Not joined
+ENQ-01420,CUET,Google Ads,26,6,Mumbai,Not joined
+ENQ-01421,MHT-CET,Google Ads,133,2,Mumbai,Not joined
+ENQ-01422,NEET,Walk-in,42,3,Mumbai,Joined
+ENQ-01423,NEET,Website,9,1,Kalyan,Joined
+ENQ-01424,NEET,Referral,68,3,Thane,Joined
+ENQ-01425,NEET,Instagram,28,5,Other,Not joined
+ENQ-01426,NEET,Referral,175,2,Navi Mumbai,Joined
+ENQ-01427,JEE,Instagram,23,6,Other,Joined
+ENQ-01428,JEE,Google Ads,110,3,Dombivli,Not joined
+ENQ-01429,MHT-CET,Google Ads,219,3,Other,Not joined
+ENQ-01430,NEET,Google Ads,18,1,Navi Mumbai,Not joined
+ENQ-01431,CUET,Referral,34,3,Mumbai,Joined
+ENQ-01432,Foundation,Referral,59,2,Mumbai,Joined
+ENQ-01433,JEE,Education Fair,18,5,Navi Mumbai,Not joined
+ENQ-01434,JEE,Instagram,52,4,Mumbai,Joined
+ENQ-01435,JEE,Instagram,33,2,Kalyan,Not joined
+ENQ-01436,CUET,Referral,32,5,Thane,Not joined
+ENQ-01437,JEE,Walk-in,42,4,Dombivli,Joined
+ENQ-01438,Foundation,Walk-in,43,3,Thane,Not joined
+ENQ-01439,CUET,Instagram,47,0,Other,Not joined
+ENQ-01440,CUET,Referral,23,1,Thane,Joined
+ENQ-01441,JEE,Walk-in,24,0,Thane,Joined
+ENQ-01442,JEE,Instagram,36,0,Dombivli,Joined
+ENQ-01443,JEE,Instagram,39,6,Dombivli,Joined
+ENQ-01444,JEE,Walk-in,27,1,Kalyan,Not joined
+ENQ-01445,JEE,Google Ads,55,3,Other,Not joined
+ENQ-01446,Foundation,Walk-in,7,3,Thane,Joined
+ENQ-01447,CUET,Website,20,3,Dombivli,Joined
+ENQ-01448,Foundation,Website,31,1,Mumbai,Not joined
+ENQ-01449,Foundation,Walk-in,18,2,Navi Mumbai,Joined
+ENQ-01450,JEE,Google Ads,190,3,Mumbai,Joined
+ENQ-01451,MHT-CET,Website,41,2,Thane,Not joined
+ENQ-01452,Foundation,Referral,48,1,Navi Mumbai,Joined
+ENQ-01453,MHT-CET,Instagram,26,3,Kalyan,Joined
+ENQ-01454,CUET,Instagram,40,0,Thane,Joined
+ENQ-01455,NEET,Education Fair,13,3,Other,Not joined
+ENQ-01456,JEE,Google Ads,34,2,Navi Mumbai,Not joined
+ENQ-01457,JEE,Google Ads,17,1,Thane,Joined
+ENQ-01458,NEET,Google Ads,31,4,Navi Mumbai,Joined
+ENQ-01459,CUET,Instagram,4,1,Thane,Not joined
+ENQ-01460,NEET,Google Ads,14,5,Thane,Joined
+ENQ-01461,MHT-CET,Referral,163,4,Kalyan,Joined
+ENQ-01462,Foundation,Google Ads,89,2,Thane,Joined
+ENQ-01463,JEE,Instagram,142,1,Thane,Not joined
+ENQ-01464,NEET,Walk-in,151,1,Kalyan,Joined
+ENQ-01465,MHT-CET,Website,77,5,Thane,Joined
+ENQ-01466,MHT-CET,Google Ads,26,3,Dombivli,Not joined
+ENQ-01467,NEET,Website,15,0,Dombivli,Not joined
+ENQ-01468,JEE,Walk-in,120,2,Thane,Joined
+ENQ-01469,MHT-CET,Walk-in,43,0,Mumbai,Joined
+ENQ-01470,JEE,Education Fair,432,2,Thane,Not joined
+ENQ-01471,CUET,Referral,29,2,Navi Mumbai,Joined
+ENQ-01472,JEE,Referral,264,0,Thane,Not joined
+ENQ-01473,JEE,Referral,35,4,Other,Joined
+ENQ-01474,NEET,Referral,144,1,Thane,Not joined
+ENQ-01475,Foundation,Referral,203,2,Kalyan,Joined
+ENQ-01476,Foundation,Referral,15,3,Thane,Joined
+ENQ-01477,NEET,Google Ads,26,5,Thane,Joined
+ENQ-01478,CUET,Google Ads,15,2,Mumbai,Joined
+ENQ-01479,NEET,Google Ads,13,5,Navi Mumbai,Joined
+ENQ-01480,NEET,Referral,76,2,Other,Joined
+ENQ-01481,NEET,Referral,34,4,Thane,Joined
+ENQ-01482,JEE,Website,43,1,Thane,Joined
+ENQ-01483,Foundation,Google Ads,69,3,Mumbai,Joined
+ENQ-01484,JEE,Referral,7,0,Mumbai,Joined
+ENQ-01485,Foundation,Website,137,6,Dombivli,Not joined
+ENQ-01486,JEE,Website,29,5,Dombivli,Not joined
+ENQ-01487,CUET,Website,67,2,Dombivli,Joined
+ENQ-01488,NEET,Website,73,2,Thane,Joined
+ENQ-01489,MHT-CET,Instagram,149,3,Mumbai,Joined
+ENQ-01490,NEET,Referral,37,1,Kalyan,Joined
+ENQ-01491,JEE,Referral,5,3,Mumbai,Joined
+ENQ-01492,MHT-CET,Instagram,43,3,Kalyan,Not joined
+ENQ-01493,Foundation,Google Ads,49,2,Thane,Not joined
+ENQ-01494,MHT-CET,Website,15,1,Mumbai,Joined
+ENQ-01495,NEET,Instagram,47,5,Dombivli,Not joined
+ENQ-01496,Foundation,Google Ads,29,0,Thane,Not joined
+ENQ-01497,MHT-CET,Website,11,3,Other,Joined
+ENQ-01498,Foundation,Website,77,0,Mumbai,Not joined
+ENQ-01499,NEET,Walk-in,24,1,Thane,Joined
+ENQ-01500,MHT-CET,Google Ads,27,0,Thane,Not joined
+ENQ-01501,MHT-CET,Referral,26,2,Thane,Joined
+ENQ-01502,CUET,Referral,131,3,Mumbai,Joined
+ENQ-01503,NEET,Instagram,39,2,Thane,Joined
+ENQ-01504,NEET,Website,44,3,Navi Mumbai,Not joined
+ENQ-01505,MHT-CET,Website,27,3,Dombivli,Joined
+ENQ-01506,Foundation,Referral,63,1,Mumbai,Joined
+ENQ-01507,MHT-CET,Referral,146,0,Thane,Joined
+ENQ-01508,NEET,Google Ads,75,3,Mumbai,Joined
+ENQ-01509,JEE,Website,78,3,Kalyan,Not joined
+ENQ-01510,MHT-CET,Walk-in,72,2,Navi Mumbai,Joined
+ENQ-01511,JEE,Education Fair,11,1,Thane,Not joined
+ENQ-01512,JEE,Website,18,4,Navi Mumbai,Joined
+ENQ-01513,Foundation,Education Fair,33,0,Mumbai,Not joined
+ENQ-01514,MHT-CET,Education Fair,20,3,Mumbai,Not joined
+ENQ-01515,MHT-CET,Google Ads,15,1,Thane,Joined
+ENQ-01516,NEET,Website,7,3,Other,Joined
+ENQ-01517,JEE,Website,11,2,Thane,Joined
+ENQ-01518,CUET,Instagram,32,3,Thane,Joined
+ENQ-01519,JEE,Referral,38,0,Thane,Not joined
+ENQ-01520,JEE,Website,19,2,Navi Mumbai,Joined
+ENQ-01521,NEET,Referral,44,1,Mumbai,Joined
+ENQ-01522,Foundation,Google Ads,27,3,Thane,Joined
+ENQ-01523,MHT-CET,Instagram,114,0,Mumbai,Not joined
+ENQ-01524,MHT-CET,Walk-in,35,0,Kalyan,Not joined
+ENQ-01525,MHT-CET,Referral,78,3,Thane,Not joined
+ENQ-01526,JEE,Referral,49,0,Dombivli,Joined
+ENQ-01527,NEET,Instagram,11,1,Mumbai,Joined
+ENQ-01528,NEET,Instagram,37,4,Thane,Not joined
+ENQ-01529,JEE,Google Ads,13,4,Other,Not joined
+ENQ-01530,NEET,Referral,36,4,Dombivli,Joined
+ENQ-01531,NEET,Instagram,20,1,Mumbai,Not joined
+ENQ-01532,JEE,Instagram,58,2,Dombivli,Not joined
+ENQ-01533,Foundation,Referral,11,3,Mumbai,Joined
+ENQ-01534,MHT-CET,Instagram,41,1,Mumbai,Not joined
+ENQ-01535,JEE,Website,70,3,Dombivli,Not joined
+ENQ-01536,NEET,Google Ads,96,0,Kalyan,Not joined
+ENQ-01537,MHT-CET,Instagram,20,5,Thane,Not joined
+ENQ-01538,MHT-CET,Referral,41,3,Navi Mumbai,Joined
+ENQ-01539,MHT-CET,Instagram,48,2,Mumbai,Joined
+ENQ-01540,NEET,Walk-in,176,2,Thane,Not joined
+ENQ-01541,MHT-CET,Google Ads,10,1,Other,Joined
+ENQ-01542,JEE,Referral,17,2,Navi Mumbai,Not joined
+ENQ-01543,NEET,Google Ads,581,3,Navi Mumbai,Not joined
+ENQ-01544,JEE,Instagram,31,2,Navi Mumbai,Joined
+ENQ-01545,NEET,Walk-in,7,2,Navi Mumbai,Joined
+ENQ-01546,NEET,Referral,23,1,Thane,Joined
+ENQ-01547,JEE,Referral,3,3,Other,Joined
+ENQ-01548,MHT-CET,Education Fair,51,2,Navi Mumbai,Not joined
+ENQ-01549,NEET,Instagram,87,1,Kalyan,Not joined
+ENQ-01550,NEET,Google Ads,17,5,Mumbai,Not joined
+ENQ-01551,JEE,Google Ads,26,2,Thane,Joined
+ENQ-01552,NEET,Referral,97,2,Thane,Joined
+ENQ-01553,NEET,Walk-in,8,6,Mumbai,Not joined
+ENQ-01554,NEET,Referral,12,2,Thane,Joined
+ENQ-01555,JEE,Walk-in,33,5,Kalyan,Joined
+ENQ-01556,MHT-CET,Google Ads,20,3,Dombivli,Joined
+ENQ-01557,CUET,Referral,31,3,Mumbai,Joined
+ENQ-01558,NEET,Google Ads,12,1,Mumbai,Joined
+ENQ-01559,Foundation,Website,50,0,Kalyan,Joined
+ENQ-01560,MHT-CET,Referral,35,2,Thane,Joined
+ENQ-01561,CUET,Website,68,0,Other,Joined
+ENQ-01562,Foundation,Referral,49,0,Mumbai,Not joined
+ENQ-01563,MHT-CET,Google Ads,49,3,Thane,Joined
+ENQ-01564,CUET,Instagram,10,3,Thane,Not joined
+ENQ-01565,MHT-CET,Education Fair,65,1,Other,Not joined
+ENQ-01566,NEET,Google Ads,30,3,Thane,Joined
+ENQ-01567,JEE,Google Ads,35,5,Kalyan,Joined
+ENQ-01568,JEE,Referral,109,3,Thane,Not joined
+ENQ-01569,NEET,Google Ads,20,3,Thane,Joined
+ENQ-01570,NEET,Walk-in,146,3,Dombivli,Joined
+ENQ-01571,NEET,Website,160,1,Thane,Not joined
+ENQ-01572,Foundation,Instagram,83,2,Thane,Joined
+ENQ-01573,Foundation,Walk-in,16,5,Mumbai,Joined
+ENQ-01574,MHT-CET,Referral,5,3,Dombivli,Joined
+ENQ-01575,JEE,Walk-in,113,3,Mumbai,Joined
+ENQ-01576,JEE,Walk-in,45,5,Thane,Joined
+ENQ-01577,MHT-CET,Google Ads,20,1,Other,Not joined
+ENQ-01578,MHT-CET,Walk-in,123,1,Kalyan,Not joined
+ENQ-01579,CUET,Website,18,3,Dombivli,Joined
+ENQ-01580,MHT-CET,Instagram,27,0,Kalyan,Not joined
+ENQ-01581,MHT-CET,Website,67,2,Kalyan,Not joined
+ENQ-01582,NEET,Google Ads,14,4,Mumbai,Joined
+ENQ-01583,NEET,Referral,36,3,Mumbai,Joined
+ENQ-01584,NEET,Website,114,1,Kalyan,Not joined
+ENQ-01585,Foundation,Google Ads,49,3,Kalyan,Not joined
+ENQ-01586,CUET,Google Ads,132,1,Other,Not joined
+ENQ-01587,NEET,Walk-in,119,4,Navi Mumbai,Joined
+ENQ-01588,Foundation,Referral,41,0,Thane,Not joined
+ENQ-01589,NEET,Website,4,4,Mumbai,Joined
+ENQ-01590,JEE,Walk-in,14,2,Navi Mumbai,Joined
+ENQ-01591,JEE,Google Ads,84,2,Mumbai,Not joined
+ENQ-01592,JEE,Walk-in,9,2,Dombivli,Joined
+ENQ-01593,CUET,Google Ads,30,1,Navi Mumbai,Joined
+ENQ-01594,NEET,Instagram,56,2,Thane,Not joined
+ENQ-01595,MHT-CET,Instagram,163,4,Navi Mumbai,Not joined
+ENQ-01596,MHT-CET,Education Fair,23,4,Navi Mumbai,Joined
+ENQ-01597,JEE,Google Ads,22,1,Dombivli,Not joined
+ENQ-01598,JEE,Google Ads,38,3,Mumbai,Joined
+ENQ-01599,MHT-CET,Education Fair,56,4,Navi Mumbai,Not joined
+ENQ-01600,NEET,Referral,35,4,Mumbai,Joined
+ENQ-01601,CUET,Walk-in,110,2,Navi Mumbai,Not joined
+ENQ-01602,JEE,Instagram,19,0,Thane,Joined
+ENQ-01603,MHT-CET,Referral,45,5,Dombivli,Joined
+ENQ-01604,MHT-CET,Instagram,62,2,Dombivli,Not joined
+ENQ-01605,JEE,Google Ads,28,2,Navi Mumbai,Not joined
+ENQ-01606,NEET,Instagram,90,3,Navi Mumbai,Not joined
+ENQ-01607,CUET,Instagram,47,1,Thane,Not joined
+ENQ-01608,NEET,Instagram,86,4,Navi Mumbai,Not joined
+ENQ-01609,NEET,Instagram,49,0,Mumbai,Joined
+ENQ-01610,NEET,Instagram,58,3,Kalyan,Not joined
+ENQ-01611,NEET,Website,22,5,Thane,Joined
+ENQ-01612,MHT-CET,Walk-in,22,6,Kalyan,Joined
+ENQ-01613,MHT-CET,Website,129,5,Thane,Not joined
+ENQ-01614,NEET,Google Ads,74,4,Navi Mumbai,Joined
+ENQ-01615,MHT-CET,Website,15,1,Navi Mumbai,Not joined
+ENQ-01616,JEE,Website,48,5,Thane,Joined
+ENQ-01617,JEE,Walk-in,4,5,Mumbai,Joined
+ENQ-01618,Foundation,Instagram,23,2,Dombivli,Joined
+ENQ-01619,CUET,Walk-in,101,2,Navi Mumbai,Not joined
+ENQ-01620,JEE,Education Fair,36,0,Thane,Joined
+ENQ-01621,JEE,Website,45,3,Mumbai,Not joined
+ENQ-01622,Foundation,Walk-in,2,3,Mumbai,Not joined
+ENQ-01623,MHT-CET,Referral,28,2,Navi Mumbai,Joined
+ENQ-01624,JEE,Google Ads,56,2,Navi Mumbai,Not joined
+ENQ-01625,NEET,Website,63,2,Thane,Not joined
+ENQ-01626,MHT-CET,Referral,101,0,Navi Mumbai,Joined
+ENQ-01627,NEET,Google Ads,33,5,Kalyan,Joined
+ENQ-01628,JEE,Website,35,1,Kalyan,Joined
+ENQ-01629,JEE,Website,11,1,Thane,Joined
+ENQ-01630,NEET,Instagram,33,0,Mumbai,Not joined
+ENQ-01631,NEET,Instagram,12,4,Mumbai,Not joined
+ENQ-01632,MHT-CET,Education Fair,7,4,Thane,Joined
+ENQ-01633,Foundation,Referral,14,0,Mumbai,Joined
+ENQ-01634,MHT-CET,Referral,170,1,Thane,Not joined
+ENQ-01635,CUET,Referral,31,2,Thane,Not joined
+ENQ-01636,NEET,Instagram,50,1,Kalyan,Joined
+ENQ-01637,NEET,Google Ads,25,3,Thane,Joined
+ENQ-01638,CUET,Instagram,7,0,Kalyan,Not joined
+ENQ-01639,JEE,Google Ads,98,2,Thane,Joined
+ENQ-01640,MHT-CET,Referral,5,2,Navi Mumbai,Joined
+ENQ-01641,MHT-CET,Walk-in,24,2,Mumbai,Joined
+ENQ-01642,JEE,Instagram,38,2,Dombivli,Joined
+ENQ-01643,NEET,Google Ads,50,1,Kalyan,Joined
+ENQ-01644,JEE,Instagram,20,1,Mumbai,Not joined
+ENQ-01645,JEE,Instagram,7,0,Navi Mumbai,Not joined
+ENQ-01646,NEET,Website,19,0,Thane,Not joined
+ENQ-01647,NEET,Walk-in,20,6,Navi Mumbai,Not joined
+ENQ-01648,MHT-CET,Walk-in,19,1,Thane,Joined
+ENQ-01649,CUET,Instagram,102,1,Mumbai,Joined
+ENQ-01650,MHT-CET,Google Ads,13,1,Thane,Joined
+ENQ-01651,NEET,Walk-in,54,3,Dombivli,Joined
+ENQ-01652,NEET,Instagram,47,5,Mumbai,Not joined
+ENQ-01653,NEET,Walk-in,101,3,Navi Mumbai,Not joined
+ENQ-01654,JEE,Instagram,36,3,Mumbai,Joined
+ENQ-01655,CUET,Walk-in,86,4,Thane,Joined
+ENQ-01656,NEET,Instagram,34,2,Thane,Joined
+ENQ-01657,JEE,Instagram,61,4,Dombivli,Joined
+ENQ-01658,MHT-CET,Referral,10,4,Dombivli,Joined
+ENQ-01659,NEET,Google Ads,3,0,Thane,Joined
+ENQ-01660,JEE,Instagram,58,2,Kalyan,Not joined
+ENQ-01661,JEE,Instagram,61,1,Mumbai,Not joined
+ENQ-01662,Foundation,Google Ads,64,0,Thane,Not joined
+ENQ-01663,MHT-CET,Google Ads,25,4,Navi Mumbai,Joined
+ENQ-01664,JEE,Website,167,0,Thane,Not joined
+ENQ-01665,CUET,Instagram,26,3,Thane,Joined
+ENQ-01666,MHT-CET,Referral,60,6,Kalyan,Joined
+ENQ-01667,MHT-CET,Instagram,71,2,Thane,Not joined
+ENQ-01668,JEE,Instagram,207,2,Dombivli,Not joined
+ENQ-01669,JEE,Walk-in,30,3,Navi Mumbai,Joined
+ENQ-01670,MHT-CET,Referral,22,4,Dombivli,Joined
+ENQ-01671,NEET,Walk-in,10,1,Navi Mumbai,Not joined
+ENQ-01672,Foundation,Website,177,1,Dombivli,Not joined
+ENQ-01673,MHT-CET,Walk-in,60,3,Mumbai,Joined
+ENQ-01674,JEE,Walk-in,62,5,Navi Mumbai,Not joined
+ENQ-01675,MHT-CET,Google Ads,781,1,Mumbai,Not joined
+ENQ-01676,CUET,Google Ads,55,2,Dombivli,Joined
+ENQ-01677,MHT-CET,Walk-in,12,6,Thane,Joined
+ENQ-01678,NEET,Referral,34,1,Navi Mumbai,Not joined
+ENQ-01679,MHT-CET,Walk-in,16,0,Kalyan,Not joined
+ENQ-01680,Foundation,Instagram,28,2,Mumbai,Not joined
+ENQ-01681,MHT-CET,Website,28,0,Dombivli,Joined
+ENQ-01682,MHT-CET,Instagram,23,1,Mumbai,Not joined
+ENQ-01683,MHT-CET,Referral,11,3,Thane,Joined
+ENQ-01684,NEET,Referral,184,3,Navi Mumbai,Joined
+ENQ-01685,JEE,Instagram,54,2,Mumbai,Joined
+ENQ-01686,JEE,Instagram,33,2,Thane,Joined
+ENQ-01687,Foundation,Walk-in,83,2,Thane,Joined
+ENQ-01688,Foundation,Education Fair,63,3,Thane,Not joined
+ENQ-01689,Foundation,Website,53,4,Kalyan,Joined
+ENQ-01690,NEET,Walk-in,78,4,Dombivli,Not joined
+ENQ-01691,MHT-CET,Instagram,46,3,Navi Mumbai,Joined
+ENQ-01692,CUET,Website,76,4,Thane,Joined
+ENQ-01693,JEE,Instagram,83,4,Navi Mumbai,Not joined
+ENQ-01694,MHT-CET,Referral,47,1,Dombivli,Joined
+ENQ-01695,MHT-CET,Website,33,5,Kalyan,Joined
+ENQ-01696,Foundation,Referral,173,4,Thane,Joined
+ENQ-01697,JEE,Walk-in,26,1,Thane,Joined
+ENQ-01698,MHT-CET,Instagram,59,0,Dombivli,Not joined
+ENQ-01699,CUET,Instagram,60,3,Dombivli,Not joined
+ENQ-01700,MHT-CET,Referral,23,2,Thane,Joined
+ENQ-01701,CUET,Google Ads,19,3,Dombivli,Not joined
+ENQ-01702,CUET,Instagram,29,2,Thane,Joined
+ENQ-01703,NEET,Referral,25,0,Thane,Joined
+ENQ-01704,Foundation,Website,10,1,Kalyan,Joined
+ENQ-01705,NEET,Instagram,22,4,Navi Mumbai,Joined
+ENQ-01706,CUET,Instagram,52,0,Mumbai,Joined
+ENQ-01707,JEE,Walk-in,135,3,Dombivli,Joined
+ENQ-01708,NEET,Website,68,1,Dombivli,Joined
+ENQ-01709,MHT-CET,Referral,3,2,Thane,Joined
+ENQ-01710,NEET,Website,74,2,Navi Mumbai,Joined
+ENQ-01711,MHT-CET,Google Ads,24,1,Kalyan,Joined
+ENQ-01712,NEET,Website,62,3,Navi Mumbai,Joined
+ENQ-01713,CUET,Education Fair,40,3,Other,Joined
+ENQ-01714,MHT-CET,Website,34,0,Kalyan,Joined
+ENQ-01715,NEET,Google Ads,37,2,Thane,Not joined
+ENQ-01716,MHT-CET,Google Ads,40,3,Thane,Not joined
+ENQ-01717,NEET,Website,145,3,Dombivli,Not joined
+ENQ-01718,Foundation,Google Ads,40,2,Other,Not joined
+ENQ-01719,MHT-CET,Google Ads,113,3,Thane,Joined
+ENQ-01720,MHT-CET,Referral,99,0,Thane,Not joined
+ENQ-01721,JEE,Website,76,0,Kalyan,Not joined
+ENQ-01722,JEE,Referral,7,3,Thane,Joined
+ENQ-01723,MHT-CET,Google Ads,117,3,Thane,Joined
+ENQ-01724,Foundation,Referral,26,4,Dombivli,Joined
+ENQ-01725,NEET,Google Ads,80,1,Dombivli,Not joined
+ENQ-01726,JEE,Google Ads,16,2,Dombivli,Joined
+ENQ-01727,NEET,Education Fair,13,3,Navi Mumbai,Joined
+ENQ-01728,MHT-CET,Instagram,264,1,Mumbai,Not joined
+ENQ-01729,JEE,Website,16,2,Dombivli,Joined
+ENQ-01730,NEET,Website,120,3,Thane,Not joined
+ENQ-01731,CUET,Google Ads,45,1,Thane,Joined
+ENQ-01732,JEE,Google Ads,27,2,Dombivli,Joined
+ENQ-01733,MHT-CET,Referral,39,1,Kalyan,Joined
+ENQ-01734,NEET,Referral,12,4,Dombivli,Joined
+ENQ-01735,MHT-CET,Instagram,40,1,Thane,Not joined
+ENQ-01736,MHT-CET,Education Fair,14,1,Other,Joined
+ENQ-01737,MHT-CET,Walk-in,28,0,Navi Mumbai,Not joined
+ENQ-01738,JEE,Website,97,0,Kalyan,Joined
+ENQ-01739,Foundation,Google Ads,51,1,Dombivli,Joined
+ENQ-01740,MHT-CET,Referral,10,3,Mumbai,Joined
+ENQ-01741,JEE,Instagram,91,0,Kalyan,Not joined
+ENQ-01742,JEE,Instagram,40,1,Navi Mumbai,Not joined
+ENQ-01743,JEE,Google Ads,24,0,Kalyan,Joined
+ENQ-01744,CUET,Referral,82,2,Dombivli,Joined
+ENQ-01745,MHT-CET,Instagram,35,0,Kalyan,Joined
+ENQ-01746,Foundation,Website,13,3,Thane,Joined
+ENQ-01747,MHT-CET,Walk-in,234,3,Thane,Joined
+ENQ-01748,Foundation,Google Ads,40,3,Other,Not joined
+ENQ-01749,NEET,Walk-in,37,1,Other,Joined
+ENQ-01750,NEET,Instagram,28,4,Other,Not joined
+ENQ-01751,Foundation,Instagram,124,3,Thane,Joined
+ENQ-01752,JEE,Referral,25,0,Mumbai,Joined
+ENQ-01753,MHT-CET,Referral,9,2,Kalyan,Joined
+ENQ-01754,MHT-CET,Website,21,3,Kalyan,Joined
+ENQ-01755,NEET,Referral,143,1,Thane,Joined
+ENQ-01756,Foundation,Walk-in,89,2,Navi Mumbai,Not joined
+ENQ-01757,JEE,Walk-in,32,3,Thane,Joined
+ENQ-01758,CUET,Walk-in,149,0,Mumbai,Joined
+ENQ-01759,CUET,Google Ads,82,5,Thane,Not joined
+ENQ-01760,CUET,Instagram,31,1,Thane,Not joined
+ENQ-01761,NEET,Education Fair,35,0,Thane,Joined
+ENQ-01762,JEE,Walk-in,55,0,Dombivli,Joined
+ENQ-01763,JEE,Instagram,18,2,Kalyan,Joined
+ENQ-01764,JEE,Instagram,41,4,Other,Joined
+ENQ-01765,JEE,Instagram,54,4,Mumbai,Not joined
+ENQ-01766,JEE,Google Ads,8,5,Mumbai,Not joined
+ENQ-01767,CUET,Referral,34,2,Mumbai,Joined
+ENQ-01768,JEE,Walk-in,30,2,Navi Mumbai,Joined
+ENQ-01769,JEE,Website,107,2,Mumbai,Not joined
+ENQ-01770,MHT-CET,Website,7,0,Kalyan,Not joined
+ENQ-01771,Foundation,Google Ads,28,4,Dombivli,Not joined
+ENQ-01772,MHT-CET,Education Fair,26,2,Dombivli,Joined
+ENQ-01773,Foundation,Website,101,2,Thane,Not joined
+ENQ-01774,MHT-CET,Google Ads,39,2,Navi Mumbai,Not joined
+ENQ-01775,Foundation,Google Ads,223,4,Thane,Not joined
+ENQ-01776,Foundation,Referral,76,1,Thane,Joined
+ENQ-01777,MHT-CET,Website,27,3,Kalyan,Joined
+ENQ-01778,NEET,Instagram,51,3,Navi Mumbai,Joined
+ENQ-01779,NEET,Website,29,4,Kalyan,Joined
+ENQ-01780,NEET,Education Fair,92,0,Thane,Not joined
+ENQ-01781,JEE,Instagram,11,1,Other,Not joined
+ENQ-01782,MHT-CET,Google Ads,18,2,Other,Joined
+ENQ-01783,NEET,Google Ads,62,4,Mumbai,Joined
+ENQ-01784,JEE,Instagram,130,5,Dombivli,Joined
+ENQ-01785,JEE,Referral,5,3,Thane,Joined
+ENQ-01786,MHT-CET,Google Ads,149,1,Kalyan,Not joined
+ENQ-01787,NEET,Education Fair,35,1,Dombivli,Not joined
+ENQ-01788,MHT-CET,Instagram,7,3,Dombivli,Not joined
+ENQ-01789,MHT-CET,Walk-in,2,1,Dombivli,Not joined
+ENQ-01790,JEE,Website,9,2,Mumbai,Joined
+ENQ-01791,MHT-CET,Instagram,40,4,Dombivli,Not joined
+ENQ-01792,NEET,Walk-in,38,2,Kalyan,Joined
+ENQ-01793,JEE,Instagram,74,2,Thane,Not joined
+ENQ-01794,MHT-CET,Instagram,24,0,Thane,Not joined
+ENQ-01795,CUET,Referral,14,1,Kalyan,Joined
+ENQ-01796,NEET,Website,27,3,Navi Mumbai,Joined
+ENQ-01797,Foundation,Website,42,2,Mumbai,Joined
+ENQ-01798,NEET,Website,50,1,Dombivli,Joined
+ENQ-01799,Foundation,Referral,19,0,Navi Mumbai,Joined
+ENQ-01800,Foundation,Walk-in,95,0,Mumbai,Not joined
+ENQ-01801,Foundation,Instagram,22,3,Mumbai,Joined
+ENQ-01802,Foundation,Instagram,18,3,Navi Mumbai,Not joined
+ENQ-01803,JEE,Walk-in,24,2,Kalyan,Joined
+ENQ-01804,MHT-CET,Instagram,112,2,Navi Mumbai,Not joined
+ENQ-01805,MHT-CET,Instagram,36,1,Mumbai,Not joined
+ENQ-01806,MHT-CET,Instagram,21,2,Kalyan,Not joined
+ENQ-01807,JEE,Website,97,0,Kalyan,Not joined
+ENQ-01808,NEET,Website,310,5,Dombivli,Not joined
+ENQ-01809,NEET,Google Ads,49,0,Thane,Joined
+ENQ-01810,JEE,Google Ads,131,2,Kalyan,Not joined
+ENQ-01811,JEE,Referral,108,0,Mumbai,Joined
+ENQ-01812,NEET,Instagram,23,3,Thane,Joined
+ENQ-01813,MHT-CET,Referral,41,1,Kalyan,Joined
+ENQ-01814,JEE,Instagram,12,5,Kalyan,Joined
+ENQ-01815,MHT-CET,Referral,33,0,Navi Mumbai,Not joined
+ENQ-01816,Foundation,Walk-in,22,4,Dombivli,Not joined
+ENQ-01817,MHT-CET,Referral,28,3,Mumbai,Joined
+ENQ-01818,NEET,Walk-in,20,1,Thane,Joined
+ENQ-01819,NEET,Website,31,1,Mumbai,Joined
+ENQ-01820,Foundation,Google Ads,67,2,Mumbai,Joined
+ENQ-01821,CUET,Website,36,4,Kalyan,Not joined
+ENQ-01822,NEET,Website,7,4,Dombivli,Joined
+ENQ-01823,Foundation,Referral,20,1,Kalyan,Joined
+ENQ-01824,Foundation,Instagram,10,2,Thane,Joined
+ENQ-01825,MHT-CET,Website,51,1,Mumbai,Not joined
+ENQ-01826,JEE,Referral,65,1,Thane,Joined
+ENQ-01827,Foundation,Walk-in,52,3,Kalyan,Not joined
+ENQ-01828,NEET,Walk-in,19,2,Thane,Joined
+ENQ-01829,CUET,Google Ads,51,1,Navi Mumbai,Not joined
+ENQ-01830,NEET,Website,26,4,Dombivli,Joined
+ENQ-01831,NEET,Referral,14,3,Kalyan,Joined
+ENQ-01832,CUET,Website,82,3,Thane,Not joined
+ENQ-01833,NEET,Referral,88,0,Mumbai,Not joined
+ENQ-01834,JEE,Referral,100,5,Navi Mumbai,Joined
+ENQ-01835,JEE,Walk-in,23,2,Navi Mumbai,Joined
+ENQ-01836,JEE,Referral,124,2,Thane,Not joined
+ENQ-01837,JEE,Website,25,0,Dombivli,Joined
+ENQ-01838,NEET,Instagram,75,4,Mumbai,Not joined
+ENQ-01839,MHT-CET,Google Ads,25,2,Mumbai,Joined
+ENQ-01840,MHT-CET,Walk-in,33,4,Thane,Joined
+ENQ-01841,JEE,Website,4,3,Mumbai,Joined
+ENQ-01842,Foundation,Website,30,4,Mumbai,Joined
+ENQ-01843,JEE,Website,44,3,Thane,Not joined
+ENQ-01844,CUET,Website,27,5,Navi Mumbai,Joined
+ENQ-01845,JEE,Education Fair,215,1,Mumbai,Joined
+ENQ-01846,Foundation,Referral,13,1,Dombivli,Joined
+ENQ-01847,NEET,Website,24,3,Other,Not joined
+ENQ-01848,Foundation,Website,17,2,Thane,Not joined
+ENQ-01849,NEET,Instagram,24,3,Thane,Not joined
+ENQ-01850,MHT-CET,Walk-in,108,3,Kalyan,Joined
+ENQ-01851,JEE,Referral,165,2,Other,Not joined
+ENQ-01852,CUET,Walk-in,21,3,Dombivli,Joined
+ENQ-01853,Foundation,Walk-in,20,1,Thane,Joined
+ENQ-01854,MHT-CET,Walk-in,13,4,Thane,Joined
+ENQ-01855,MHT-CET,Website,140,0,Thane,Joined
+ENQ-01856,CUET,Instagram,117,3,Dombivli,Not joined
+ENQ-01857,JEE,Google Ads,37,4,Navi Mumbai,Not joined
+ENQ-01858,NEET,Referral,11,1,Mumbai,Joined
+ENQ-01859,NEET,Website,12,1,Navi Mumbai,Not joined
+ENQ-01860,NEET,Instagram,48,1,Thane,Not joined
+ENQ-01861,Foundation,Referral,68,2,Navi Mumbai,Not joined
+ENQ-01862,CUET,Instagram,6,2,Thane,Joined
+ENQ-01863,CUET,Website,30,0,Navi Mumbai,Not joined
+ENQ-01864,Foundation,Walk-in,188,4,Kalyan,Joined
+ENQ-01865,Foundation,Google Ads,33,1,Kalyan,Not joined
+ENQ-01866,MHT-CET,Walk-in,167,2,Mumbai,Not joined
+ENQ-01867,CUET,Referral,75,3,Dombivli,Not joined
+ENQ-01868,JEE,Walk-in,14,0,Kalyan,Joined
+ENQ-01869,Foundation,Website,31,0,Thane,Not joined
+ENQ-01870,MHT-CET,Referral,36,6,Thane,Joined
+ENQ-01871,NEET,Walk-in,16,3,Navi Mumbai,Joined
+ENQ-01872,NEET,Instagram,16,0,Thane,Joined
+ENQ-01873,CUET,Instagram,169,4,Thane,Not joined
+ENQ-01874,CUET,Instagram,16,2,Thane,Not joined
+ENQ-01875,CUET,Education Fair,113,0,Thane,Joined
+ENQ-01876,MHT-CET,Referral,27,3,Mumbai,Joined
+ENQ-01877,NEET,Instagram,39,2,Navi Mumbai,Joined
+ENQ-01878,NEET,Education Fair,69,1,Thane,Not joined
+ENQ-01879,Foundation,Instagram,23,4,Kalyan,Not joined
+ENQ-01880,Foundation,Referral,69,1,Thane,Joined
+ENQ-01881,Foundation,Website,6,1,Mumbai,Not joined
+ENQ-01882,Foundation,Google Ads,61,1,Thane,Not joined
+ENQ-01883,NEET,Website,4,3,Kalyan,Joined
+ENQ-01884,MHT-CET,Referral,33,3,Other,Not joined
+ENQ-01885,NEET,Education Fair,91,4,Mumbai,Joined
+ENQ-01886,NEET,Instagram,73,1,Thane,Not joined
+ENQ-01887,JEE,Education Fair,12,3,Thane,Joined
+ENQ-01888,JEE,Google Ads,13,2,Thane,Joined
+ENQ-01889,MHT-CET,Google Ads,21,1,Dombivli,Not joined
+ENQ-01890,NEET,Walk-in,48,0,Thane,Joined
+ENQ-01891,JEE,Instagram,6,4,Other,Joined
+ENQ-01892,MHT-CET,Website,40,1,Navi Mumbai,Joined
+ENQ-01893,Foundation,Referral,54,3,Mumbai,Joined
+ENQ-01894,JEE,Referral,31,2,Dombivli,Joined
+ENQ-01895,NEET,Google Ads,67,0,Thane,Joined
+ENQ-01896,JEE,Website,50,6,Kalyan,Not joined
+ENQ-01897,MHT-CET,Walk-in,24,4,Thane,Joined
+ENQ-01898,NEET,Referral,6,2,Dombivli,Joined
+ENQ-01899,JEE,Instagram,46,3,Navi Mumbai,Joined
+ENQ-01900,JEE,Instagram,16,2,Thane,Joined
+ENQ-01901,Foundation,Instagram,23,3,Dombivli,Not joined
+ENQ-01902,JEE,Google Ads,64,1,Thane,Joined
+ENQ-01903,MHT-CET,Website,155,2,Thane,Joined
+ENQ-01904,JEE,Referral,39,1,Dombivli,Not joined
+ENQ-01905,Foundation,Walk-in,68,2,Mumbai,Not joined
+ENQ-01906,NEET,Website,10,2,Dombivli,Not joined
+ENQ-01907,NEET,Google Ads,51,1,Navi Mumbai,Not joined
+ENQ-01908,JEE,Google Ads,38,6,Navi Mumbai,Not joined
+ENQ-01909,MHT-CET,Referral,130,0,Thane,Joined
+ENQ-01910,MHT-CET,Google Ads,24,0,Thane,Joined
+ENQ-01911,JEE,Referral,32,2,Other,Not joined
+ENQ-01912,JEE,Referral,111,3,Thane,Joined
+ENQ-01913,CUET,Google Ads,37,1,Navi Mumbai,Joined
+ENQ-01914,Foundation,Walk-in,14,2,Thane,Joined
+ENQ-01915,JEE,Walk-in,457,3,Thane,Joined
+ENQ-01916,JEE,Walk-in,15,0,Navi Mumbai,Joined
+ENQ-01917,MHT-CET,Referral,38,6,Dombivli,Not joined
+ENQ-01918,MHT-CET,Referral,56,1,Kalyan,Joined
+ENQ-01919,Foundation,Website,52,3,Dombivli,Not joined
+ENQ-01920,CUET,Referral,34,0,Thane,Joined
+ENQ-01921,NEET,Instagram,34,3,Mumbai,Joined
+ENQ-01922,NEET,Google Ads,32,4,Thane,Not joined
+ENQ-01923,NEET,Walk-in,14,0,Kalyan,Joined
+ENQ-01924,NEET,Google Ads,312,1,Mumbai,Not joined
+ENQ-01925,JEE,Instagram,33,1,Navi Mumbai,Not joined
+ENQ-01926,JEE,Referral,71,0,Thane,Not joined
+ENQ-01927,NEET,Referral,29,6,Dombivli,Joined
+ENQ-01928,MHT-CET,Google Ads,29,3,Dombivli,Not joined
+ENQ-01929,JEE,Instagram,26,3,Dombivli,Joined
+ENQ-01930,NEET,Google Ads,9,5,Thane,Joined
+ENQ-01931,Foundation,Referral,35,4,Other,Not joined
+ENQ-01932,Foundation,Referral,27,4,Thane,Joined
+ENQ-01933,MHT-CET,Referral,123,1,Mumbai,Not joined
+ENQ-01934,MHT-CET,Instagram,13,1,Thane,Joined
+ENQ-01935,MHT-CET,Referral,23,1,Thane,Not joined
+ENQ-01936,JEE,Walk-in,17,2,Navi Mumbai,Joined
+ENQ-01937,NEET,Walk-in,159,2,Thane,Joined
+ENQ-01938,Foundation,Website,18,1,Mumbai,Not joined
+ENQ-01939,JEE,Referral,69,2,Navi Mumbai,Not joined
+ENQ-01940,JEE,Instagram,102,2,Dombivli,Joined
+ENQ-01941,JEE,Instagram,35,1,Kalyan,Joined
+ENQ-01942,NEET,Instagram,11,1,Navi Mumbai,Not joined
+ENQ-01943,NEET,Instagram,11,2,Thane,Not joined
+ENQ-01944,JEE,Website,92,2,Dombivli,Joined
+ENQ-01945,MHT-CET,Instagram,12,3,Thane,Joined
+ENQ-01946,CUET,Google Ads,59,3,Thane,Not joined
+ENQ-01947,JEE,Instagram,45,1,Thane,Not joined
+ENQ-01948,CUET,Instagram,58,0,Kalyan,Not joined
+ENQ-01949,JEE,Google Ads,63,1,Mumbai,Not joined
+ENQ-01950,CUET,Walk-in,17,1,Navi Mumbai,Not joined
+ENQ-01951,CUET,Referral,16,2,Mumbai,Joined
+ENQ-01952,JEE,Education Fair,80,6,Mumbai,Not joined
+ENQ-01953,MHT-CET,Google Ads,22,1,Mumbai,Not joined
+ENQ-01954,CUET,Website,3,1,Thane,Joined
+ENQ-01955,CUET,Instagram,75,3,Mumbai,Not joined
+ENQ-01956,CUET,Referral,15,2,Navi Mumbai,Joined
+ENQ-01957,Foundation,Education Fair,63,0,Navi Mumbai,Not joined
+ENQ-01958,JEE,Google Ads,152,1,Thane,Joined
+ENQ-01959,MHT-CET,Instagram,41,5,Kalyan,Not joined
+ENQ-01960,Foundation,Walk-in,104,0,Mumbai,Not joined
+ENQ-01961,Foundation,Walk-in,47,3,Thane,Joined
+ENQ-01962,NEET,Instagram,183,4,Thane,Not joined
+ENQ-01963,Foundation,Website,15,1,Mumbai,Not joined
+ENQ-01964,JEE,Walk-in,40,3,Mumbai,Not joined
+ENQ-01965,MHT-CET,Walk-in,77,1,Kalyan,Joined
+ENQ-01966,JEE,Instagram,34,1,Thane,Not joined
+ENQ-01967,MHT-CET,Referral,121,1,Kalyan,Joined
+ENQ-01968,MHT-CET,Instagram,27,6,Thane,Joined
+ENQ-01969,NEET,Referral,289,1,Navi Mumbai,Not joined
+ENQ-01970,Foundation,Instagram,304,1,Dombivli,Not joined
+ENQ-01971,NEET,Education Fair,53,5,Mumbai,Not joined
+ENQ-01972,CUET,Instagram,68,1,Thane,Not joined
+ENQ-01973,MHT-CET,Referral,125,4,Navi Mumbai,Joined
+ENQ-01974,NEET,Instagram,13,3,Other,Joined
+ENQ-01975,JEE,Instagram,12,2,Other,Joined
+ENQ-01976,JEE,Instagram,133,3,Thane,Joined
+ENQ-01977,NEET,Instagram,52,3,Kalyan,Joined
+ENQ-01978,CUET,Instagram,33,0,Mumbai,Not joined
+ENQ-01979,MHT-CET,Referral,41,6,Thane,Joined
+ENQ-01980,JEE,Website,4,5,Kalyan,Joined
+ENQ-01981,MHT-CET,Instagram,34,4,Mumbai,Joined
+ENQ-01982,NEET,Referral,20,3,Navi Mumbai,Joined
+ENQ-01983,MHT-CET,Referral,97,2,Dombivli,Joined
+ENQ-01984,JEE,Instagram,104,2,Mumbai,Not joined
+ENQ-01985,Foundation,Walk-in,70,0,Kalyan,Not joined
+ENQ-01986,CUET,Instagram,59,2,Mumbai,Not joined
+ENQ-01987,NEET,Instagram,10,3,Thane,Joined
+ENQ-01988,MHT-CET,Referral,71,3,Mumbai,Joined
+ENQ-01989,CUET,Education Fair,74,1,Other,Joined
+ENQ-01990,JEE,Education Fair,132,2,Mumbai,Not joined
+ENQ-01991,JEE,Education Fair,303,3,Thane,Joined
+ENQ-01992,MHT-CET,Referral,8,2,Kalyan,Joined
+ENQ-01993,NEET,Instagram,28,5,Other,Joined
+ENQ-01994,JEE,Walk-in,20,3,Dombivli,Joined
+ENQ-01995,NEET,Instagram,48,0,Navi Mumbai,Joined
+ENQ-01996,MHT-CET,Instagram,41,0,Mumbai,Not joined
+ENQ-01997,NEET,Instagram,32,3,Navi Mumbai,Joined
+ENQ-01998,NEET,Referral,107,2,Dombivli,Joined
+ENQ-01999,MHT-CET,Walk-in,14,4,Dombivli,Not joined
+ENQ-02000,Foundation,Instagram,15,1,Dombivli,Joined

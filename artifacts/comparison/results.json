@@ -1,0 +1,123 @@
+{
+  "source": "synthetic_coaching_enquiries.csv",
+  "sha256": "ddb320bdd8eebcd65e36eb41ed0293048b05e0ea2aa43a4ede51c263a0fde8f4",
+  "features": [
+    "course",
+    "source",
+    "location",
+    "response_time_minutes",
+    "followups"
+  ],
+  "seed": 412,
+  "joined": 1142,
+  "training": 1400,
+  "validation": 300,
+  "test": 300,
+  "full_fit": 2000,
+  "test_joined": 171,
+  "models": {
+    "Logistic regression": {
+      "settings": {},
+      "threshold": 0.34,
+      "validation_ap": 0.7469681472330116,
+      "test": {
+        "accuracy": 0.6733333333333333,
+        "precision": 0.6431372549019608,
+        "recall": 0.9590643274853801,
+        "f1": 0.7699530516431925,
+        "pr_auc": 0.744587885006365,
+        "brier": 0.21297178737713798,
+        "roc_auc": 0.6983544131646947,
+        "true_positive": 164,
+        "false_positive": 91,
+        "true_negative": 38,
+        "false_negative": 7
+      },
+      "full_fit_artifact": "logistic_regression.joblib"
+    },
+    "Random Forest": {
+      "settings": {
+        "depth": 8
+      },
+      "threshold": 0.21,
+      "validation_ap": 0.7298812510170659,
+      "test": {
+        "accuracy": 0.6166666666666667,
+        "precision": 0.599290780141844,
+        "recall": 0.9883040935672515,
+        "f1": 0.7461368653421634,
+        "pr_auc": 0.7353287371007877,
+        "brier": 0.21843769662303128,
+        "roc_auc": 0.6772972482886803,
+        "true_positive": 169,
+        "false_positive": 113,
+        "true_negative": 16,
+        "false_negative": 2
+      },
+      "full_fit_artifact": "random_forest.joblib"
+    },
+    "XGBoost": {
+      "settings": {
+        "depth": 1
+      },
+      "threshold": 0.33,
+      "validation_ap": 0.7641588328239665,
+      "test": {
+        "accuracy": 0.6266666666666667,
+        "precision": 0.6064981949458483,
+        "recall": 0.9824561403508771,
+        "f1": 0.75,
+        "pr_auc": 0.7428500396787032,
+        "brier": 0.21387989819049835,
+        "roc_auc": 0.6966090937939163,
+        "true_positive": 168,
+        "false_positive": 109,
+        "true_negative": 20,
+        "false_negative": 3
+      },
+      "full_fit_artifact": "xgboost.joblib"
+    },
+    "CatBoost": {
+      "settings": {
+        "depth": 2
+      },
+      "threshold": 0.32,
+      "validation_ap": 0.766421893546996,
+      "test": {
+        "accuracy": 0.65,
+        "precision": 0.6213235294117647,
+        "recall": 0.9883040935672515,
+        "f1": 0.7629796839729119,
+        "pr_auc": 0.7557205219661755,
+        "brier": 0.2111744677475598,
+        "roc_auc": 0.7039077020717167,
+        "true_positive": 169,
+        "false_positive": 103,
+        "true_negative": 26,
+        "false_negative": 2
+      },
+      "full_fit_artifact": "catboost.joblib"
+    },
+    "LightGBM": {
+      "settings": {
+        "num_leaves": 3
+      },
+      "threshold": 0.39,
+      "validation_ap": 0.7569501190885736,
+      "test": {
+        "accuracy": 0.6566666666666666,
+        "precision": 0.6382113821138211,
+        "recall": 0.9181286549707602,
+        "f1": 0.7529976019184652,
+        "pr_auc": 0.7409398153119755,
+        "brier": 0.21249161454470344,
+        "roc_auc": 0.696541094337912,
+        "true_positive": 157,
+        "false_positive": 89,
+        "true_negative": 40,
+        "false_negative": 14
+      },
+      "full_fit_artifact": "lightgbm.joblib"
+    }
+  }
+}

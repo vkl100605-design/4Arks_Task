@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.github/modernize/.runtime/
+.uv-cache/
+Implementation_Plan.pdf
+Project_Brief.pdf
+Lead Scoring System Dashboard.png
+runtime/
